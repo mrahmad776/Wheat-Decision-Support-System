@@ -1,0 +1,13 @@
+sowing_window,fertiliser_strategy,nitrogen_kg_ha,phosphorus_kg_ha,expected_yield_kg_ha,expected_mds_acre,pi_95_lower_kg_ha,pi_95_upper_kg_ha,p10_worst_case_kg_ha,prob_below_3200_pct,fertiliser_cost_pkr_ha,expected_net_margin_pkr_ha,p10_net_margin_pkr_ha,advisory_tier
+Optimal (Nov 1-20),"Low-Input (N=90, P=45)",90.0,45.0,3637.4,36.8,3025.2,4253.6,3235.1,7.9,41490.0,313158.0,273928.0,HIGH-RETURN OPTION (If Budget Permits)
+Optimal (Nov 1-20),"Affordable Balanced (N=135, P=65)",135.0,65.0,3805.8,38.5,3216.7,4415.3,3403.9,2.2,60930.0,310133.0,270951.0,PRIMARY ADVISORY (Best Risk-Cost Balance)
+Optimal (Nov 1-20),"Recommended High (N=160, P=80)",160.0,80.0,3917.8,39.64,3290.2,4555.7,3511.5,1.2,73760.0,308225.0,268607.0,MODERATE / FALLBACK
+Optimal (Nov 1-20),"Excessive Over-Dose (N=210, P=105)",210.0,105.0,3887.8,39.33,3242.7,4526.1,3467.1,1.9,96810.0,282253.0,241230.0,INEFFICIENT OVER-SPEND (Diminishing Returns)
+Moderate Delay (Nov 21-Dec 5),"Low-Input (N=90, P=45)",90.0,45.0,3507.3,35.48,2885.6,4140.6,3113.7,16.4,41490.0,300468.0,262094.0,MODERATE / FALLBACK
+Moderate Delay (Nov 21-Dec 5),"Affordable Balanced (N=135, P=65)",135.0,65.0,3670.2,37.13,3043.8,4288.6,3260.7,7.0,60930.0,296916.0,256986.0,MODERATE / FALLBACK
+Moderate Delay (Nov 21-Dec 5),"Recommended High (N=160, P=80)",160.0,80.0,3771.5,38.16,3177.6,4385.7,3368.4,2.9,73760.0,293963.0,254654.0,MODERATE / FALLBACK
+Moderate Delay (Nov 21-Dec 5),"Excessive Over-Dose (N=210, P=105)",210.0,105.0,3759.0,38.03,3152.1,4352.9,3363.8,3.4,96810.0,269691.0,231159.0,INEFFICIENT OVER-SPEND (Diminishing Returns)
+Late Sowing (>Dec 5),"Low-Input (N=90, P=45)",90.0,45.0,3167.4,32.04,2532.5,3772.3,2749.1,53.0,41490.0,267327.0,226545.0,HIGH DOWNSIDE RISK (Avoid Delay)
+Late Sowing (>Dec 5),"Affordable Balanced (N=135, P=65)",135.0,65.0,3326.9,33.66,2684.5,3973.0,2923.7,33.7,60930.0,263443.0,224128.0,HIGH DOWNSIDE RISK (Avoid Delay)
+Late Sowing (>Dec 5),"Recommended High (N=160, P=80)",160.0,80.0,3439.5,34.8,2829.3,4051.8,3050.1,22.0,73760.0,261596.0,223627.0,HIGH DOWNSIDE RISK (Avoid Delay)
+Late Sowing (>Dec 5),"Excessive Over-Dose (N=210, P=105)",210.0,105.0,3422.5,34.63,2763.0,4068.9,3013.3,23.6,96810.0,236887.0,196988.0,HIGH DOWNSIDE RISK (Avoid Delay)

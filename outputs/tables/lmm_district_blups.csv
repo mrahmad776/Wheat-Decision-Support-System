@@ -1,0 +1,42 @@
+district,random_intercept_blup_kg_ha,n_obs,is_multan_division
+Bahawalnagar,788.29,39,0
+Lodhran,702.99,151,1
+Rajanpur,697.47,40,0
+Vehari,651.4,157,1
+Sahiwal,564.62,38,0
+Khanewal,470.51,154,1
+Okara,423.47,38,0
+Multan,405.51,154,1
+Rahim Yar Khan,383.26,40,0
+Muzaffargarh,333.86,36,0
+Kasur,311.36,40,0
+Jhang,304.49,42,0
+Faisalabad,262.48,40,0
+Hafizabad,215.42,39,0
+Pakpattan,211.83,43,0
+Nankana Sahib,209.41,37,0
+Kot Addu,199.29,9,0
+Lahore,186.93,36,0
+Toba Tek Singh,166.55,41,0
+Layyah,120.91,41,0
+Bahawalpur,107.05,41,0
+Chiniot,91.17,41,0
+Sheikhupura,9.87,35,0
+Dera Ghazi Khan,-149.55,39,0
+Mandi Bahauddin,-152.01,39,0
+Wazirabad,-280.48,8,0
+Gujranwala,-288.81,38,0
+Narowal,-355.7,41,0
+Sargodha,-369.21,38,0
+Mianwali,-395.45,39,0
+Bhakkar,-428.36,42,0
+Rawalpindi,-452.84,39,0
+Sialkot,-507.73,41,0
+Chakwal,-802.76,38,0
+Jhelum,-814.97,36,0
+Attock,-836.36,44,0
+Khushab,-885.45,41,0
+Islamabad,-942.97,40,0
+Murree,-981.99,9,0
+Gujrat,-1090.28,40,0
+Talagang,-1243.73,9,0

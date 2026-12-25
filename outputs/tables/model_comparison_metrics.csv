@@ -1,0 +1,4 @@
+model,effective_df,log_likelihood,aic,bic,in_sample_rmse,in_sample_r2,cv5_grouped_rmse,cv5_grouped_mae,cv5_grouped_r2,cv5_multan_rmse,temporal_holdout_rmse,temporal_holdout_mae
+Model 0: Pooled OLS (Baseline),11.0,-14559.43,29140.86,29202.21,418.2,0.6595,425.14,334.76,0.6481,334.38,531.47,452.35
+Model 1: Linear Mixed-Effects (LMM),12.0,-14043.25,28110.5,28177.43,341.82,0.7725,359.08,286.66,0.749,357.79,416.52,334.12
+Model 2: Penalized B-Spline GAM,72.07,-13620.42,27384.98,27786.9,258.57,0.8698,282.49,224.9,0.8446,273.36,368.37,289.22

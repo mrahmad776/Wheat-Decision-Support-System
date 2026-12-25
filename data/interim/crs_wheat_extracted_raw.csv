@@ -1,0 +1,389 @@
+report_year,season,entity_type,district,area_acres_000_irri,area_hectares_000_irri,prod_tonnes_000_irri,yield_kg_ha_irri,yield_mds_acre_irri,area_acres_000_total,area_hectares_000_total,prod_tonnes_000_total,yield_kg_ha_total,yield_mds_acre_total,area_acres_000_unirri,area_hectares_000_unirri,prod_tonnes_000_unirri,yield_kg_ha_unirri,yield_mds_acre_unirri,raw_name,division,region,season_start_year
+2016-17,2015-16,district,Attock,36.0,14.57,43.37,2977.0,32.28,464.0,187.77,335.23,1802.0,19.54,428.0,173.2,291.86,1685.0,18.27,Attock,Rawalpindi,North/Central Punjab,2015
+2016-17,2015-16,district,Bahawalnagar,898.0,363.4,1124.18,3093.0,33.54,917.0,371.09,1132.48,3058.0,33.16,19.0,7.69,8.3,1079.0,11.7,Bahawalnagar,Bahawalpur,South Punjab,2015
+2016-17,2015-16,district,Bahawalpur,732.0,296.22,965.0,3258.0,35.32,742.0,300.27,969.03,3239.0,35.12,10.0,4.05,4.03,996.0,10.8,Bahawalpur,Bahawalpur,South Punjab,2015
+2016-17,2015-16,district,Bhakkar,423.0,171.18,398.5,2328.0,25.24,446.0,180.49,411.68,2225.0,24.12,23.0,9.31,13.18,1416.0,15.35,Bhakkar,Sargodha,North/Central Punjab,2015
+2016-17,2015-16,district,Chakwal,11.0,4.45,12.19,2739.0,29.7,321.0,129.9,233.88,1845.0,20.0,310.0,125.45,221.69,1767.0,19.16,Chakwal,Rawalpindi,North/Central Punjab,2015
+2016-17,2015-16,district,Chiniot,267.0,108.05,316.61,2930.0,31.77,267.0,108.05,316.61,2930.0,31.77,,,,,,Chiniot,Faisalabad,North/Central Punjab,2015
+2016-17,2015-16,district,Dera Ghazi Khan,439.0,177.65,505.33,2844.0,30.84,472.0,191.0,527.69,2784.0,30.19,33.0,13.35,22.36,1674.0,18.15,D.G. Khan,D.G. Khan,South Punjab,2015
+2016-17,2015-16,district,Faisalabad,743.0,300.67,944.83,3142.0,34.07,743.0,300.67,944.83,3142.0,34.07,,,,,,Faisalabad,Faisalabad,North/Central Punjab,2015
+2016-17,2015-16,district,Gujranwala,555.0,224.6,665.37,2962.0,32.12,557.0,225.41,666.55,2960.0,32.09,2.0,0.81,1.18,1453.0,15.75,Gujranwala,Gujranwala,North/Central Punjab,2015
+2016-17,2015-16,district,Gujrat,198.0,80.13,171.68,2143.0,23.23,375.0,151.76,257.23,1700.0,18.43,177.0,71.63,85.55,1194.0,12.95,Gujrat,Gujranwala,North/Central Punjab,2015
+2016-17,2015-16,district,Hafizabad,386.0,156.21,479.33,3069.0,33.27,386.0,156.21,479.33,3069.0,33.27,,,,,,Hafizabad,Gujranwala,North/Central Punjab,2015
+2016-17,2015-16,district,Islamabad,,,,,,29.0,11.74,19.38,1651.0,17.9,29.0,11.74,19.38,1651.0,17.9,Islamabad,Rawalpindi,North/Central Punjab,2015
+2016-17,2015-16,district,Jhang,740.0,299.46,868.65,2901.0,31.45,743.0,300.67,869.67,2895.0,31.39,3.0,1.21,1.02,840.0,9.11,Jhang,Faisalabad,North/Central Punjab,2015
+2016-17,2015-16,district,Jhelum,49.0,19.83,58.76,2963.0,32.13,140.0,56.66,127.37,2222.0,24.09,91.0,36.83,68.61,1863.0,20.2,Jhelum,Rawalpindi,North/Central Punjab,2015
+2016-17,2015-16,district,Kasur,408.0,165.11,478.93,2901.0,31.45,409.0,165.51,479.49,2901.0,31.45,1.0,0.4,0.56,1383.0,15.0,Kasur,Lahore,North/Central Punjab,2015
+2016-17,2015-16,district,Khanewal,503.0,203.55,656.35,3224.0,34.96,505.0,204.36,657.34,3201.0,34.71,2.0,0.81,0.99,1229.0,13.32,Khanewal,Multan,South Punjab,2015
+2016-17,2015-16,district,Khushab,172.0,69.6,167.3,2404.0,26.06,237.0,95.91,189.01,1999.0,21.67,65.0,26.31,21.71,825.0,8.95,Khushab,Sargodha,North/Central Punjab,2015
+2016-17,2015-16,district,Lahore,141.0,57.06,170.15,2982.0,32.33,141.0,57.06,170.15,2982.0,32.33,,,,,,Lahore,Lahore,North/Central Punjab,2015
+2016-17,2015-16,district,Layyah,567.0,229.45,600.82,2618.0,28.39,579.0,234.31,604.36,2528.0,27.41,12.0,4.86,3.54,729.0,7.9,Layyah,D.G. Khan,South Punjab,2015
+2016-17,2015-16,district,Lodhran,502.0,203.15,688.02,3387.0,36.72,502.0,203.15,688.02,3387.0,36.72,,,,,,Lodhran,Multan,South Punjab,2015
+2016-17,2015-16,district,Mandi Bahauddin,363.0,146.9,380.72,2592.0,28.1,367.0,148.52,382.3,2573.0,27.9,4.0,1.62,1.58,976.0,10.58,M.B. Din,Gujranwala,North/Central Punjab,2015
+2016-17,2015-16,district,Mianwali,348.0,140.83,319.92,2272.0,24.63,429.0,173.61,353.63,1997.0,21.65,81.0,32.78,33.71,1028.0,11.15,Mianwali,Sargodha,North/Central Punjab,2015
+2016-17,2015-16,district,Multan,459.0,185.75,564.5,3039.0,32.95,462.0,186.96,566.05,3032.0,32.87,3.0,1.21,1.55,1275.0,13.82,Multan,Multan,South Punjab,2015
+2016-17,2015-16,district,Muzaffargarh,689.0,278.82,855.59,3069.0,33.27,751.0,303.91,876.21,2909.0,31.54,62.0,25.09,20.62,822.0,8.91,Muzaffargarh,D.G. Khan,South Punjab,2015
+2016-17,2015-16,district,Nankana Sahib,307.0,124.24,400.94,3227.0,34.99,307.0,124.24,400.94,3227.0,34.99,,,,,,Nankana Sahib,Lahore,North/Central Punjab,2015
+2016-17,2015-16,district,Narowal,257.0,104.0,264.85,2547.0,27.61,364.0,147.3,306.98,2066.0,22.4,107.0,43.3,42.13,973.0,10.55,Narowal,Gujranwala,North/Central Punjab,2015
+2016-17,2015-16,district,Okara,506.0,204.77,651.01,3179.0,34.47,506.0,204.77,651.01,3179.0,34.47,,,,,,Okara,Sahiwal,North/Central Punjab,2015
+2016-17,2015-16,district,Pakpattan,401.0,162.28,555.13,3421.0,37.09,401.0,162.28,555.13,3421.0,37.09,,,,,,Pakpattan,Sahiwal,North/Central Punjab,2015
+2016-17,2015-16,district,Rahim Yar Khan,753.0,304.72,1010.67,3317.0,35.96,764.0,309.17,1015.97,3288.0,35.65,11.0,4.45,5.3,1190.0,12.9,Rahim Yar Khan,Bahawalpur,South Punjab,2015
+2016-17,2015-16,district,Rajanpur,413.0,167.13,529.35,3167.0,34.34,429.0,173.6,534.46,2906.0,31.51,16.0,6.47,5.11,789.0,8.55,Rajan Pur,D.G. Khan,South Punjab,2015
+2016-17,2015-16,district,Rawalpindi,11.0,4.45,6.91,1552.0,16.83,272.0,110.07,183.82,1671.0,18.12,261.0,105.62,176.91,1675.0,18.16,Rawalpindi,Rawalpindi,North/Central Punjab,2015
+2016-17,2015-16,district,Sahiwal,387.0,156.61,490.97,3135.0,33.99,387.0,156.61,490.97,3135.0,33.99,,,,,,Sahiwal,Sahiwal,North/Central Punjab,2015
+2016-17,2015-16,district,Sargodha,535.0,216.5,539.35,2491.0,27.01,535.0,216.5,539.35,2491.0,27.01,,,,,,Sargodha,Sargodha,North/Central Punjab,2015
+2016-17,2015-16,district,Sheikhupura,541.0,218.93,630.21,2879.0,31.21,541.0,218.93,630.21,2879.0,31.21,,,,,,Sheikhupura,Lahore,North/Central Punjab,2015
+2016-17,2015-16,district,Sialkot,509.0,205.98,504.4,2449.0,26.55,509.0,205.98,504.4,2449.0,26.55,,,,,,Sialkot,Gujranwala,North/Central Punjab,2015
+2016-17,2015-16,district,Toba Tek Singh,417.0,168.75,569.97,3378.0,36.62,417.0,168.75,569.97,3378.0,36.62,,,,,,T.T. Singh,Faisalabad,North/Central Punjab,2015
+2016-17,2015-16,district,Vehari,669.0,270.73,885.94,3272.0,35.48,669.0,270.73,885.94,3272.0,35.48,,,,,,Vehari,Multan,South Punjab,2015
+2016-17,2015-16,province,Punjab,15335.0,6205.73,18475.8,2977.0,32.28,17085.0,6913.92,19526.67,2824.0,30.62,1750.0,708.19,1050.87,1484.0,16.09,PUNJAB,Punjab,Punjab,2015
+2016-17,2016-17,district,Attock,57.0,23.07,53.23,2308.0,25.02,374.0,151.35,205.03,1355.0,14.69,317.0,128.28,151.8,1183.0,12.83,Attock,Rawalpindi,North/Central Punjab,2016
+2016-17,2016-17,district,Bahawalnagar,902.0,365.02,1209.31,3313.0,35.92,921.0,372.71,1218.43,3269.0,35.44,19.0,7.69,9.12,1186.0,12.86,Bahawalnagar,Bahawalpur,South Punjab,2016
+2016-17,2016-17,district,Bahawalpur,709.0,286.92,982.05,3423.0,37.11,715.0,289.35,984.49,3402.0,36.89,6.0,2.43,2.44,1005.0,10.9,Bahawalpur,Bahawalpur,South Punjab,2016
+2016-17,2016-17,district,Bhakkar,398.0,161.06,507.45,3151.0,34.16,418.0,169.15,519.39,3070.0,33.29,20.0,8.09,11.94,1476.0,16.0,Bhakkar,Sargodha,North/Central Punjab,2016
+2016-17,2016-17,district,Chakwal,16.0,6.47,19.29,2979.0,32.3,285.0,115.33,143.29,1242.0,13.47,269.0,108.86,124.0,1139.0,12.35,Chakwal,Rawalpindi,North/Central Punjab,2016
+2016-17,2016-17,district,Chiniot,259.0,104.81,320.95,3062.0,33.2,259.0,104.81,320.95,3062.0,33.2,,,,,,Chiniot,Faisalabad,North/Central Punjab,2016
+2016-17,2016-17,district,Dera Ghazi Khan,426.0,172.39,572.89,3323.0,36.03,454.0,183.72,590.89,3216.0,34.87,28.0,11.33,18.0,1588.0,17.22,D.G. Khan,D.G. Khan,South Punjab,2016
+2016-17,2016-17,district,Faisalabad,714.0,288.94,947.13,3278.0,35.54,714.0,288.94,947.13,3278.0,35.54,,,,,,Faisalabad,Faisalabad,North/Central Punjab,2016
+2016-17,2016-17,district,Gujranwala,549.0,222.17,668.01,3007.0,32.6,551.0,222.98,669.19,3001.0,32.54,2.0,0.81,1.18,1457.0,15.8,Gujranwala,Gujranwala,North/Central Punjab,2016
+2016-17,2016-17,district,Gujrat,201.0,81.34,185.46,2280.0,24.72,377.0,152.56,281.96,1848.0,20.04,176.0,71.22,96.5,1355.0,14.69,Gujrat,Gujranwala,North/Central Punjab,2016
+2016-17,2016-17,district,Hafizabad,404.0,163.49,554.31,3390.0,36.76,404.0,163.49,554.31,3390.0,36.76,,,,,,Hafizabad,Gujranwala,North/Central Punjab,2016
+2016-17,2016-17,district,Islamabad,,,,,,26.0,10.52,12.13,1153.0,12.5,26.0,10.52,12.13,1153.0,12.5,Islamabad,Rawalpindi,North/Central Punjab,2016
+2016-17,2016-17,district,Jhang,710.0,287.32,916.39,3189.0,34.58,713.0,288.53,917.4,3179.0,34.47,3.0,1.21,1.01,830.0,9.0,Jhang,Faisalabad,North/Central Punjab,2016
+2016-17,2016-17,district,Jhelum,47.0,19.02,48.51,2550.0,27.65,133.0,53.82,96.21,1787.0,19.38,86.0,34.8,47.7,1371.0,14.86,Jhelum,Rawalpindi,North/Central Punjab,2016
+2016-17,2016-17,district,Kasur,406.0,164.3,526.44,3204.0,34.74,406.0,164.3,526.44,3204.0,34.74,,,,,,Kasur,Lahore,North/Central Punjab,2016
+2016-17,2016-17,district,Khanewal,493.0,199.51,752.42,3771.0,40.89,495.0,200.32,753.54,3762.0,40.79,2.0,0.81,1.12,1383.0,15.0,Khanewal,Multan,South Punjab,2016
+2016-17,2016-17,district,Khushab,162.0,65.56,173.9,2653.0,28.76,222.0,89.84,192.51,2143.0,23.23,60.0,24.28,18.61,766.0,8.31,Khushab,Sargodha,North/Central Punjab,2016
+2016-17,2016-17,district,Lahore,133.0,53.82,176.72,3283.0,35.6,142.0,57.46,181.12,3152.0,34.17,9.0,3.64,4.4,1209.0,13.11,Lahore,Lahore,North/Central Punjab,2016
+2016-17,2016-17,district,Layyah,559.0,226.21,698.96,3090.0,33.5,571.0,231.06,702.77,3041.0,32.97,12.0,4.85,3.81,785.0,8.51,Layyah,D.G. Khan,South Punjab,2016
+2016-17,2016-17,district,Lodhran,507.0,205.17,796.68,3883.0,42.1,507.0,205.17,796.68,3883.0,42.1,,,,,,Lodhran,Multan,South Punjab,2016
+2016-17,2016-17,district,Mandi Bahauddin,371.0,150.13,473.3,3152.0,34.18,375.0,151.75,474.66,3128.0,33.91,4.0,1.62,1.36,839.0,9.1,M.B. Din,Gujranwala,North/Central Punjab,2016
+2016-17,2016-17,district,Mianwali,338.0,136.78,426.54,3118.0,33.81,386.0,156.21,456.17,2920.0,31.66,48.0,19.43,29.63,1526.0,16.54,Mianwali,Sargodha,North/Central Punjab,2016
+2016-17,2016-17,district,Multan,467.0,188.98,614.43,3251.0,35.25,469.0,189.79,615.54,3243.0,35.16,2.0,0.81,1.11,1374.0,14.9,Multan,Multan,South Punjab,2016
+2016-17,2016-17,district,Muzaffargarh,688.0,278.42,909.05,3265.0,35.4,713.0,288.54,917.65,3180.0,34.48,25.0,10.12,8.6,850.0,9.22,Muzaffargarh,D.G. Khan,South Punjab,2016
+2016-17,2016-17,district,Nankana Sahib,301.0,121.81,422.42,3468.0,37.6,301.0,121.81,422.42,3468.0,37.6,,,,,,Nankana Sahib,Lahore,North/Central Punjab,2016
+2016-17,2016-17,district,Narowal,263.0,106.43,303.23,2849.0,30.89,360.0,145.69,356.56,2448.0,26.54,97.0,39.26,53.33,1359.0,14.73,Narowal,Gujranwala,North/Central Punjab,2016
+2016-17,2016-17,district,Okara,511.0,206.79,707.6,3422.0,37.1,511.0,206.79,707.6,3422.0,37.1,,,,,,Okara,Sahiwal,North/Central Punjab,2016
+2016-17,2016-17,district,Pakpattan,357.0,144.47,510.88,3536.0,38.34,357.0,144.47,510.88,3536.0,38.34,,,,,,Pakpattan,Sahiwal,North/Central Punjab,2016
+2016-17,2016-17,district,Rahim Yar Khan,681.0,275.58,948.6,3442.0,37.32,690.0,279.22,953.73,3415.0,37.03,9.0,3.64,5.13,1408.0,15.27,Rahim Yar Khan,Bahawalpur,South Punjab,2016
+2016-17,2016-17,district,Rajanpur,425.0,171.99,592.64,3446.0,37.36,433.0,175.23,595.03,3396.0,36.82,8.0,3.24,2.39,738.0,8.0,Rajan Pur,D.G. Khan,South Punjab,2016
+2016-17,2016-17,district,Rawalpindi,10.0,4.05,11.41,2820.0,30.57,240.0,97.13,119.58,1231.0,13.35,230.0,93.08,108.17,1162.0,12.6,Rawalpindi,Rawalpindi,North/Central Punjab,2016
+2016-17,2016-17,district,Sahiwal,352.0,142.45,504.51,3542.0,38.4,352.0,142.45,504.51,3542.0,38.4,,,,,,Sahiwal,Sahiwal,North/Central Punjab,2016
+2016-17,2016-17,district,Sargodha,507.0,205.17,572.44,2790.0,30.25,507.0,205.17,572.44,2790.0,30.25,,,,,,Sargodha,Sargodha,North/Central Punjab,2016
+2016-17,2016-17,district,Sheikhupura,525.0,212.46,674.08,3173.0,34.4,525.0,212.46,674.08,3173.0,34.4,,,,,,Sheikhupura,Lahore,North/Central Punjab,2016
+2016-17,2016-17,district,Sialkot,517.0,209.22,536.26,2563.0,27.79,517.0,209.22,536.26,2563.0,27.79,,,,,,Sialkot,Gujranwala,North/Central Punjab,2016
+2016-17,2016-17,district,Toba Tek Singh,409.0,165.52,582.54,3520.0,38.16,409.0,165.52,582.54,3520.0,38.16,,,,,,T.T. Singh,Faisalabad,North/Central Punjab,2016
+2016-17,2016-17,district,Vehari,626.0,253.33,852.83,3366.0,36.5,626.0,253.33,852.83,3366.0,36.5,,,,,,Vehari,Multan,South Punjab,2016
+2016-17,2016-17,province,Punjab,15000.0,6070.17,19752.86,3254.0,35.28,16458.0,6660.19,20466.34,3073.0,33.32,1458.0,590.02,713.48,1209.0,13.11,PUNJAB,Punjab,Punjab,2016
+2018-19,2017-18,district,Attock,41.0,16.59,46.51,2803.0,30.39,374.0,151.35,223.13,1474.0,15.98,333.0,134.76,176.62,1311.0,14.21,Attock,Rawalpindi,North/Central Punjab,2017
+2018-19,2017-18,district,Bahawalnagar,895.0,362.19,1125.43,3107.0,33.69,912.0,369.07,1132.71,3069.0,33.28,17.0,6.88,7.28,1059.0,11.48,Bahawalnagar,Bahawalpur,South Punjab,2017
+2018-19,2017-18,district,Bahawalpur,702.0,284.09,920.21,3239.0,35.12,707.0,286.11,921.88,3222.0,34.93,5.0,2.02,1.67,825.0,8.94,Bahawalpur,Bahawalpur,South Punjab,2017
+2018-19,2017-18,district,Bhakkar,395.0,159.85,375.07,2346.0,25.44,401.0,162.28,378.2,2331.0,25.27,6.0,2.43,3.13,1289.0,13.98,Bhakkar,Sargodha,North/Central Punjab,2017
+2018-19,2017-18,district,Chakwal,16.0,6.47,12.1,1869.0,20.26,287.0,116.14,129.23,1112.0,12.06,271.0,109.67,117.13,1068.0,11.58,Chakwal,Rawalpindi,North/Central Punjab,2017
+2018-19,2017-18,district,Chiniot,283.0,114.52,340.86,2976.0,32.27,283.0,114.52,340.86,2976.0,32.27,,,,,,Chiniot,Faisalabad,North/Central Punjab,2017
+2018-19,2017-18,district,Dera Ghazi Khan,426.0,172.39,537.75,3119.0,33.82,446.0,180.48,547.75,3034.0,32.9,20.0,8.09,10.0,1236.0,13.4,D.G. Khan,D.G. Khan,South Punjab,2017
+2018-19,2017-18,district,Faisalabad,664.0,268.71,861.48,3206.0,34.76,664.0,268.71,861.48,3206.0,34.76,,,,,,Faisalabad,Faisalabad,North/Central Punjab,2017
+2018-19,2017-18,district,Gujranwala,542.0,219.34,693.48,3162.0,34.28,542.0,219.34,693.48,3162.0,34.28,,,,,,Gujranwala,Gujranwala,North/Central Punjab,2017
+2018-19,2017-18,district,Gujrat,240.0,97.12,236.94,2440.0,26.45,377.0,152.56,307.66,2016.0,21.86,137.0,55.44,70.72,1276.0,13.83,Gujrat,Gujranwala,North/Central Punjab,2017
+2018-19,2017-18,district,Hafizabad,395.0,159.85,555.52,3475.0,37.68,395.0,159.85,555.52,3475.0,37.68,,,,,,Hafizabad,Gujranwala,North/Central Punjab,2017
+2018-19,2017-18,district,Islamabad,,,,,,26.0,10.52,15.63,1486.0,16.11,26.0,10.52,15.63,1486.0,16.11,Islamabad,Rawalpindi,North/Central Punjab,2017
+2018-19,2017-18,district,Jhang,681.0,275.59,871.84,3164.0,34.3,684.0,276.8,872.93,3153.0,34.19,3.0,1.21,1.09,,9.73,Jhang,Faisalabad,North/Central Punjab,2017
+2018-19,2017-18,district,Jhelum,46.0,18.62,46.34,2489.0,26.99,139.0,56.25,85.7,1524.0,16.52,93.0,37.63,39.36,1046.0,11.34,Jhelum,Rawalpindi,North/Central Punjab,2017
+2018-19,2017-18,district,Kasur,402.0,162.68,514.5,3163.0,34.29,402.0,162.68,514.5,3163.0,34.29,,,,,,Kasur,Lahore,North/Central Punjab,2017
+2018-19,2017-18,district,Khanewal,479.0,193.84,674.55,3480.0,37.73,481.0,194.65,675.73,3472.0,37.64,2.0,0.81,1.18,1457.0,15.8,Khanewal,Multan,South Punjab,2017
+2018-19,2017-18,district,Khushab,195.0,78.91,179.92,2280.0,24.72,230.0,93.07,191.53,2058.0,22.31,35.0,14.16,11.61,820.0,8.89,Khushab,Sargodha,North/Central Punjab,2017
+2018-19,2017-18,district,Lahore,129.0,52.2,168.52,3228.0,35.0,136.0,55.04,171.67,3119.0,33.82,7.0,2.84,3.15,,12.06,Lahore,Lahore,North/Central Punjab,2017
+2018-19,2017-18,district,Layyah,546.0,220.95,540.05,2444.0,26.5,547.0,221.36,540.35,2441.0,26.47,1.0,0.41,0.3,,8.0,Layyah,D.G. Khan,South Punjab,2017
+2018-19,2017-18,district,Lodhran,505.0,204.36,698.16,3416.0,37.04,505.0,204.36,698.16,3416.0,37.04,,,,,,Lodhran,Multan,South Punjab,2017
+2018-19,2017-18,district,Mandi Bahauddin,366.0,148.11,421.16,2844.0,30.83,370.0,149.73,422.47,2821.0,30.59,4.0,1.62,1.31,807.0,8.75,M.B. Din,Gujranwala,North/Central Punjab,2017
+2018-19,2017-18,district,Mianwali,341.0,138.0,342.5,2482.0,26.91,386.0,156.21,361.21,2312.0,25.07,45.0,18.21,18.71,1027.0,11.14,Mianwali,Sargodha,North/Central Punjab,2017
+2018-19,2017-18,district,Multan,469.0,189.8,611.28,3221.0,34.92,471.0,190.61,612.31,3212.0,34.83,2.0,0.81,1.03,1277.0,13.85,Multan,Multan,South Punjab,2017
+2018-19,2017-18,district,Muzaffargarh,681.0,275.59,896.49,3253.0,35.27,711.0,287.73,905.67,3148.0,34.13,30.0,12.14,9.18,756.0,8.2,Muzaffargarh,D.G. Khan,South Punjab,2017
+2018-19,2017-18,district,Nankana Sahib,298.0,120.59,391.52,3247.0,35.2,298.0,120.59,391.52,3247.0,35.2,,,,,,Nankana Sahib,Lahore,North/Central Punjab,2017
+2018-19,2017-18,district,Narowal,293.0,118.57,344.38,2904.0,31.49,362.0,146.49,383.32,2617.0,28.37,69.0,27.92,38.94,1395.0,15.12,Narowal,Gujranwala,North/Central Punjab,2017
+2018-19,2017-18,district,Okara,499.0,201.93,642.93,3184.0,34.52,499.0,201.93,642.93,3184.0,34.52,,,,,,Okara,Sahiwal,North/Central Punjab,2017
+2018-19,2017-18,district,Pakpattan,330.0,133.54,463.37,3470.0,37.62,330.0,133.54,463.37,3470.0,37.62,,,,,,Pakpattan,Sahiwal,North/Central Punjab,2017
+2018-19,2017-18,district,Rahim Yar Khan,672.0,271.94,813.16,2990.0,32.42,680.0,275.18,817.56,2971.0,32.21,8.0,3.24,4.4,1359.0,14.74,Rahim Yar Khan,Bahawalpur,South Punjab,2017
+2018-19,2017-18,district,Rajanpur,436.0,176.44,539.96,3060.0,33.18,442.0,178.87,541.3,3026.0,32.81,6.0,2.43,1.34,553.0,6.0,Rajan Pur,D.G. Khan,South Punjab,2017
+2018-19,2017-18,district,Rawalpindi,10.0,4.05,10.29,2544.0,27.58,257.0,104.0,155.86,1499.0,16.25,247.0,99.95,145.57,1456.0,15.79,Rawalpindi,Rawalpindi,North/Central Punjab,2017
+2018-19,2017-18,district,Sahiwal,353.0,142.85,496.46,3475.0,37.68,354.0,143.26,496.91,3469.0,37.61,1.0,0.41,0.45,,12.0,Sahiwal,Sahiwal,North/Central Punjab,2017
+2018-19,2017-18,district,Sargodha,477.0,193.03,535.18,2772.0,30.06,478.0,193.43,535.55,2769.0,30.02,1.0,0.4,0.37,,10.0,Sargodha,Sargodha,North/Central Punjab,2017
+2018-19,2017-18,district,Sheikhupura,524.0,212.05,685.71,3234.0,35.06,524.0,212.05,685.71,3234.0,35.06,,,,,,Sheikhupura,Lahore,North/Central Punjab,2017
+2018-19,2017-18,district,Sialkot,502.0,203.15,554.24,2728.0,29.58,502.0,203.15,554.24,2728.0,29.58,,,,,,Sialkot,Gujranwala,North/Central Punjab,2017
+2018-19,2017-18,district,Toba Tek Singh,403.0,163.09,552.03,3385.0,36.7,403.0,163.09,552.03,3385.0,36.7,,,,,,T.T. Singh,Faisalabad,North/Central Punjab,2017
+2018-19,2017-18,district,Vehari,605.0,244.83,798.48,3261.0,35.36,605.0,244.83,798.48,3261.0,35.36,,,,,,Vehari,Multan,South Punjab,2017
+2018-19,2017-18,province,Punjab,14841.0,6005.83,18498.37,3080.0,33.39,16210.0,6559.83,19178.54,2924.0,31.7,1369.0,554.0,680.17,1228.0,13.31,PUNJAB,Punjab,Punjab,2017
+2018-19,2018-19,district,Attock,40.0,16.19,42.59,2631.0,28.53,374.0,151.35,286.93,1895.0,20.55,334.0,135.16,244.34,1808.0,19.6,Attock,Rawalpindi,North/Central Punjab,2018
+2018-19,2018-19,district,Bahawalnagar,870.0,352.07,1153.09,3275.0,35.51,882.0,356.92,1158.39,3246.0,35.19,12.0,4.85,5.3,1091.0,11.83,Bahawalnagar,Bahawalpur,South Punjab,2018
+2018-19,2018-19,district,Bahawalpur,705.0,285.3,860.46,3016.0,32.7,705.0,285.3,860.46,3016.0,32.7,,,,,,Bahawalpur,Bahawalpur,South Punjab,2018
+2018-19,2018-19,district,Bhakkar,367.0,148.52,328.75,2214.0,24.0,372.0,150.54,331.38,2202.0,23.87,5.0,2.02,2.63,1300.0,14.09,Bhakkar,Sargodha,North/Central Punjab,2018
+2018-19,2018-19,district,Chakwal,23.0,9.31,15.82,1700.0,18.43,296.0,119.79,160.1,1336.0,14.49,273.0,110.48,144.28,1306.0,14.16,Chakwal,Rawalpindi,North/Central Punjab,2018
+2018-19,2018-19,district,Chiniot,275.0,111.29,322.3,2896.0,31.4,275.0,111.29,322.3,2896.0,31.4,,,,,,Chiniot,Faisalabad,North/Central Punjab,2018
+2018-19,2018-19,district,Dera Ghazi Khan,433.0,175.23,515.07,2939.0,31.87,453.0,183.32,524.92,2864.0,31.05,20.0,8.09,9.85,1217.0,13.2,D.G. Khan,D.G. Khan,South Punjab,2018
+2018-19,2018-19,district,Faisalabad,667.0,269.92,844.95,3130.0,33.94,667.0,269.92,844.95,3130.0,33.94,,,,,,Faisalabad,Faisalabad,North/Central Punjab,2018
+2018-19,2018-19,district,Gujranwala,546.0,220.95,584.88,2647.0,28.7,546.0,220.95,584.88,2647.0,28.7,,,,,,Gujranwala,Gujranwala,North/Central Punjab,2018
+2018-19,2018-19,district,Gujrat,237.0,95.91,172.32,1797.0,19.48,374.0,151.35,240.18,1587.0,17.21,137.0,55.44,67.86,1224.0,13.27,Gujrat,Gujranwala,North/Central Punjab,2018
+2018-19,2018-19,district,Hafizabad,409.0,165.51,494.92,2990.0,32.42,409.0,165.51,494.92,2990.0,32.42,,,,,,Hafizabad,Gujranwala,North/Central Punjab,2018
+2018-19,2018-19,district,Islamabad,,,,,,29.0,11.74,15.35,1308.0,14.18,29.0,11.74,15.35,1308.0,14.18,Islamabad,Rawalpindi,North/Central Punjab,2018
+2018-19,2018-19,district,Jhang,683.0,276.39,866.75,3136.0,34.0,683.0,276.39,866.75,3136.0,34.0,,,,,,Jhang,Faisalabad,North/Central Punjab,2018
+2018-19,2018-19,district,Jhelum,51.0,20.64,40.72,1973.0,21.39,132.0,53.42,85.1,1593.0,17.27,81.0,32.78,44.38,1354.0,14.68,Jhelum,Rawalpindi,North/Central Punjab,2018
+2018-19,2018-19,district,Kasur,400.0,161.87,467.3,2887.0,31.3,400.0,161.87,467.3,2887.0,31.3,,,,,,Kasur,Lahore,North/Central Punjab,2018
+2018-19,2018-19,district,Khanewal,473.0,191.41,597.78,3123.0,33.86,473.0,191.41,597.78,3123.0,33.86,,,,,,Khanewal,Multan,South Punjab,2018
+2018-19,2018-19,district,Khushab,209.0,84.58,157.19,1858.0,20.15,234.0,94.7,167.45,1768.0,19.17,25.0,10.12,10.26,1015.0,11.0,Khushab,Sargodha,North/Central Punjab,2018
+2018-19,2018-19,district,Lahore,131.0,53.01,166.98,3150.0,34.15,131.0,53.01,166.98,3150.0,34.15,,,,,,Lahore,Lahore,North/Central Punjab,2018
+2018-19,2018-19,district,Layyah,536.0,216.91,568.97,2623.0,28.44,536.0,216.91,568.97,2623.0,28.44,,,,,,Layyah,D.G. Khan,South Punjab,2018
+2018-19,2018-19,district,Lodhran,484.0,195.86,663.53,3388.0,36.73,484.0,195.86,663.53,3388.0,36.73,,,,,,Lodhran,Multan,South Punjab,2018
+2018-19,2018-19,district,Mandi Bahauddin,366.0,148.11,387.69,2618.0,28.38,370.0,149.73,389.02,2598.0,28.17,4.0,1.62,1.33,822.0,8.91,M.B. Din,Gujranwala,North/Central Punjab,2018
+2018-19,2018-19,district,Mianwali,317.0,128.28,293.67,2289.0,24.82,377.0,152.56,337.09,2210.0,23.96,60.0,24.28,43.42,1788.0,19.39,Mianwali,Sargodha,North/Central Punjab,2018
+2018-19,2018-19,district,Multan,461.0,186.56,581.93,3119.0,33.82,461.0,186.56,581.93,3119.0,33.82,,,,,,Multan,Multan,South Punjab,2018
+2018-19,2018-19,district,Muzaffargarh,711.0,287.73,902.82,3138.0,34.02,731.0,295.82,908.91,3072.0,33.31,20.0,8.09,6.09,753.0,8.16,Muzaffargarh,D.G. Khan,South Punjab,2018
+2018-19,2018-19,district,Nankana Sahib,295.0,119.38,380.53,3188.0,34.56,295.0,119.38,380.53,3188.0,34.56,,,,,,Nankana Sahib,Lahore,North/Central Punjab,2018
+2018-19,2018-19,district,Narowal,288.0,116.55,269.17,2309.0,25.04,356.0,144.07,314.12,2180.0,23.64,68.0,27.52,44.95,1633.0,17.71,Narowal,Gujranwala,North/Central Punjab,2018
+2018-19,2018-19,district,Okara,449.0,181.7,598.62,3295.0,35.72,449.0,181.7,598.62,3295.0,35.72,,,,,,Okara,Sahiwal,North/Central Punjab,2018
+2018-19,2018-19,district,Pakpattan,304.0,123.02,431.74,3509.0,38.05,304.0,123.02,431.74,3509.0,38.05,,,,,,Pakpattan,Sahiwal,North/Central Punjab,2018
+2018-19,2018-19,district,Rahim Yar Khan,769.0,311.2,1010.04,3246.0,35.19,796.0,322.13,1025.44,3183.0,34.51,27.0,10.93,15.4,1409.0,15.28,Rahim Yar Khan,Bahawalpur,South Punjab,2018
+2018-19,2018-19,district,Rajanpur,451.0,182.51,558.87,3062.0,33.2,456.0,184.53,559.92,3034.0,32.9,5.0,2.02,1.05,519.0,5.63,Rajan Pur,D.G. Khan,South Punjab,2018
+2018-19,2018-19,district,Rawalpindi,9.0,3.64,8.73,2397.0,25.99,256.0,103.6,161.49,1559.0,16.9,247.0,99.96,152.76,1528.0,16.57,Rawalpindi,Rawalpindi,North/Central Punjab,2018
+2018-19,2018-19,district,Sahiwal,342.0,138.4,451.5,3262.0,35.37,342.0,138.4,451.5,3262.0,35.37,,,,,,Sahiwal,Sahiwal,North/Central Punjab,2018
+2018-19,2018-19,district,Sargodha,501.0,202.74,527.52,2602.0,28.21,501.0,202.74,527.52,2602.0,28.21,,,,,,Sargodha,Sargodha,North/Central Punjab,2018
+2018-19,2018-19,district,Sheikhupura,522.0,211.24,637.69,3019.0,32.73,522.0,211.24,637.69,3019.0,32.73,,,,,,Sheikhupura,Lahore,North/Central Punjab,2018
+2018-19,2018-19,district,Sialkot,458.0,185.34,471.47,2544.0,27.58,458.0,185.34,471.47,2544.0,27.58,,,,,,Sialkot,Gujranwala,North/Central Punjab,2018
+2018-19,2018-19,district,Toba Tek Singh,393.0,159.04,535.4,3366.0,36.5,393.0,159.04,535.4,3366.0,36.5,,,,,,T.T. Singh,Faisalabad,North/Central Punjab,2018
+2018-19,2018-19,district,Vehari,530.0,214.48,656.17,3059.0,33.17,530.0,214.48,656.17,3059.0,33.17,,,,,,Vehari,Multan,South Punjab,2018
+2018-19,2018-19,province,Punjab,14705.0,5950.79,17567.93,2952.0,32.01,16052.0,6495.89,18377.18,2829.0,30.67,1347.0,545.1,809.25,1485.0,16.1,PUNJAB,Punjab,Punjab,2018
+2020-21,2019-20,district,Attock,15.0,6.07,15.0,2466.0,26.74,497.0,201.12,331.0,1644.0,17.83,482.0,195.05,316.0,1619.0,17.55,Attock,Rawalpindi,North/Central Punjab,2019
+2020-21,2019-20,district,Bahawalnagar,998.0,403.87,1501.0,3718.0,40.31,1001.0,405.08,1504.0,3712.0,40.25,3.0,1.21,2.0,1960.0,21.25,Bahawalnagar,Bahawalpur,South Punjab,2019
+2020-21,2019-20,district,Bahawalpur,740.0,299.46,992.0,3312.0,35.91,740.0,299.46,992.0,3312.0,35.91,,,,,,Bahawalpur,Bahawalpur,South Punjab,2019
+2020-21,2019-20,district,Bhakkar,448.0,181.3,443.0,2444.0,26.5,460.0,186.16,446.0,2398.0,26.0,12.0,4.86,3.0,661.0,7.17,Bhakkar,Sargodha,North/Central Punjab,2019
+2020-21,2019-20,district,Chakwal,0.0,,0.0,,,382.0,154.59,266.0,1718.0,18.63,382.0,154.59,266.0,1718.0,18.63,Chakwal,Rawalpindi,North/Central Punjab,2019
+2020-21,2019-20,district,Chiniot,187.0,75.67,239.0,3152.0,34.17,187.0,75.67,239.0,3152.0,34.17,,,,,,Chiniot,Faisalabad,North/Central Punjab,2019
+2020-21,2019-20,district,Dera Ghazi Khan,590.0,238.76,768.0,3218.0,34.89,627.0,253.73,788.0,3107.0,33.69,37.0,14.97,20.0,1332.0,14.44,D.G. Khan,D.G. Khan,South Punjab,2019
+2020-21,2019-20,district,Faisalabad,570.0,230.67,794.0,3441.0,37.31,570.0,230.67,794.0,3441.0,37.31,,,,,,Faisalabad,Faisalabad,North/Central Punjab,2019
+2020-21,2019-20,district,Gujranwala,551.0,222.98,702.0,3150.0,34.15,551.0,222.98,702.0,3150.0,34.15,,,,,,Gujranwala,Gujranwala,North/Central Punjab,2019
+2020-21,2019-20,district,Gujrat,239.0,96.72,202.0,2087.0,22.63,362.0,146.5,280.0,1909.0,20.7,123.0,49.78,78.0,1564.0,16.96,Gujrat,Gujranwala,North/Central Punjab,2019
+2020-21,2019-20,district,Hafizabad,361.0,146.09,418.0,2859.0,31.0,361.0,146.09,418.0,2859.0,31.0,,,,,,Hafizabad,Gujranwala,North/Central Punjab,2019
+2020-21,2019-20,district,Islamabad,,,,,,85.0,34.4,55.0,1593.0,17.27,85.0,34.4,55.0,1593.0,17.27,Islamabad,Rawalpindi,North/Central Punjab,2019
+2020-21,2019-20,district,Jhang,656.0,265.47,798.0,3006.0,32.59,660.0,267.09,799.0,2992.0,32.44,4.0,1.62,1.0,698.0,7.57,Jhang,Faisalabad,North/Central Punjab,2019
+2020-21,2019-20,district,Jhelum,28.0,11.33,31.0,2744.0,29.75,182.0,73.65,110.0,1497.0,16.23,154.0,62.32,79.0,1271.0,13.78,Jhelum,Rawalpindi,North/Central Punjab,2019
+2020-21,2019-20,district,Kasur,325.0,131.52,478.0,3636.0,39.42,325.0,131.52,478.0,3636.0,39.42,,,,,,Kasur,Lahore,North/Central Punjab,2019
+2020-21,2019-20,district,Khanewal,545.0,220.55,726.0,3290.0,35.67,545.0,220.55,726.0,3290.0,35.67,,,,,,Khanewal,Multan,South Punjab,2019
+2020-21,2019-20,district,Khushab,267.0,108.05,219.0,2023.0,21.93,312.0,126.26,238.0,1884.0,20.43,45.0,18.21,19.0,1059.0,11.48,Khushab,Sargodha,North/Central Punjab,2019
+2020-21,2019-20,district,Lahore,101.0,40.87,148.0,3609.0,39.13,101.0,40.87,148.0,3609.0,39.13,,,,,,Lahore,Lahore,North/Central Punjab,2019
+2020-21,2019-20,district,Layyah,635.0,256.97,739.0,2876.0,31.18,655.0,265.07,750.0,2830.0,30.68,20.0,8.1,11.0,1375.0,14.91,Layyah,D.G. Khan,South Punjab,2019
+2020-21,2019-20,district,Lodhran,407.0,164.7,554.0,3366.0,36.5,407.0,164.7,554.0,3366.0,36.5,,,,,,Lodhran,Multan,South Punjab,2019
+2020-21,2019-20,district,Mandi Bahauddin,312.0,126.26,354.0,2808.0,30.44,312.0,126.26,354.0,2808.0,30.44,,,,,0.0,M.B. Din,Gujranwala,North/Central Punjab,2019
+2020-21,2019-20,district,Mianwali,470.0,190.2,444.0,2333.0,25.3,520.0,210.43,472.0,2242.0,24.31,50.0,20.23,28.0,1386.0,15.03,Mianwali,Sargodha,North/Central Punjab,2019
+2020-21,2019-20,district,Multan,410.0,165.92,564.0,3400.0,36.86,410.0,165.92,564.0,3400.0,36.86,,,,,,Multan,Multan,South Punjab,2019
+2020-21,2019-20,district,Muzaffargarh,642.0,259.8,816.0,3140.0,34.05,642.0,259.8,816.0,3140.0,34.05,,,,,,Muzaffargarh,D.G. Khan,South Punjab,2019
+2020-21,2019-20,district,Nankana Sahib,310.0,125.45,420.0,3352.0,36.34,310.0,125.45,420.0,3352.0,36.34,,,,,,Nankana Sahib,Lahore,North/Central Punjab,2019
+2020-21,2019-20,district,Narowal,200.0,80.93,173.0,2143.0,23.23,240.0,97.12,209.0,2148.0,23.29,40.0,16.19,35.0,2177.0,23.6,Narowal,Gujranwala,North/Central Punjab,2019
+2020-21,2019-20,district,Okara,343.0,138.8,506.0,3646.0,39.53,343.0,138.8,506.0,3646.0,39.53,,,,,,Okara,Sahiwal,North/Central Punjab,2019
+2020-21,2019-20,district,Pakpattan,239.0,96.72,363.0,3749.0,40.65,239.0,96.72,363.0,3749.0,40.65,,,,,,Pakpattan,Sahiwal,North/Central Punjab,2019
+2020-21,2019-20,district,Rahim Yar Khan,720.0,291.37,1016.0,3488.0,37.82,720.0,291.37,1016.0,3488.0,37.82,,,,,,Rahim Yar Khan,Bahawalpur,South Punjab,2019
+2020-21,2019-20,district,Rajanpur,597.0,241.59,836.0,3459.0,37.5,597.0,241.59,836.0,3459.0,37.5,,,0.0,,,Rajan Pur,D.G. Khan,South Punjab,2019
+2020-21,2019-20,district,Rawalpindi,4.0,1.62,5.0,2897.0,31.41,374.0,151.35,230.0,1520.0,16.48,370.0,149.73,225.0,1505.0,16.32,Rawalpindi,Rawalpindi,North/Central Punjab,2019
+2020-21,2019-20,district,Sahiwal,264.0,106.84,378.0,3543.0,38.41,264.0,106.84,378.0,3543.0,38.41,,,,,,Sahiwal,Sahiwal,North/Central Punjab,2019
+2020-21,2019-20,district,Sargodha,512.0,207.19,559.0,2696.0,29.23,512.0,207.19,559.0,2696.0,29.23,,,,,,Sargodha,Sargodha,North/Central Punjab,2019
+2020-21,2019-20,district,Sheikhupura,495.0,200.32,648.0,3234.0,35.06,495.0,200.32,648.0,3234.0,35.06,,,,,,Sheikhupura,Lahore,North/Central Punjab,2019
+2020-21,2019-20,district,Sialkot,319.0,129.09,294.0,2278.0,24.7,319.0,129.09,294.0,2278.0,24.7,,,,,0.0,Sialkot,Gujranwala,North/Central Punjab,2019
+2020-21,2019-20,district,Toba Tek Singh,351.0,142.04,498.0,3507.0,38.02,351.0,142.04,498.0,3507.0,38.02,,,,,,T.T. Singh,Faisalabad,North/Central Punjab,2019
+2020-21,2019-20,district,Vehari,442.0,178.87,622.0,3476.0,37.69,442.0,178.87,622.0,3476.0,37.69,,,,,,Vehari,Multan,South Punjab,2019
+2020-21,2019-20,province,Punjab,14293.0,5784.06,18262.9,3157.0,34.23,16100.0,6515.32,19401.9,2978.0,32.29,1807.0,731.26,1138.98,1558.0,16.89,PUNJAB,Punjab,Punjab,2019
+2020-21,2020-21,district,Attock,8.0,3.24,9.0,2858.0,28.91,502.0,203.15,359.0,1767.0,17.88,494.0,199.91,350.0,1750.0,17.7,Attock,Rawalpindi,North/Central Punjab,2020
+2020-21,2020-21,district,Bahawalnagar,1052.0,425.72,1584.0,3720.0,37.64,1055.0,426.93,1587.0,3718.0,37.61,3.0,1.21,3.0,2686.0,27.17,Bahawalnagar,Bahawalpur,South Punjab,2020
+2020-21,2020-21,district,Bahawalpur,744.0,301.08,1003.0,3331.0,33.7,744.0,301.08,1003.0,3331.0,33.7,,,,,,Bahawalpur,Bahawalpur,South Punjab,2020
+2020-21,2020-21,district,Bhakkar,460.0,186.15,524.0,2815.0,28.48,466.0,188.58,526.0,2787.0,28.2,6.0,2.43,2.0,705.0,7.13,Bhakkar,Sargodha,North/Central Punjab,2020
+2020-21,2020-21,district,Chakwal,7.0,2.83,8.0,2693.0,27.25,383.0,154.99,261.0,1682.0,17.02,376.0,152.16,253.0,1664.0,16.83,Chakwal,Rawalpindi,North/Central Punjab,2020
+2020-21,2020-21,district,Chiniot,253.0,102.38,341.0,3333.0,33.72,253.0,102.38,341.0,3333.0,33.72,,,,,,Chiniot,Faisalabad,North/Central Punjab,2020
+2020-21,2020-21,district,Dera Ghazi Khan,577.0,233.5,760.0,3256.0,32.94,577.0,233.5,760.0,3256.0,32.94,,,,,,D.G. Khan,D.G. Khan,South Punjab,2020
+2020-21,2020-21,district,Faisalabad,629.0,254.54,845.0,3318.0,33.57,629.0,254.54,845.0,3318.0,33.57,,,,,,Faisalabad,Faisalabad,North/Central Punjab,2020
+2020-21,2020-21,district,Gujranwala,560.0,226.62,720.0,3176.0,32.13,560.0,226.62,720.0,3176.0,32.13,,,,,,Gujranwala,Gujranwala,North/Central Punjab,2020
+2020-21,2020-21,district,Gujrat,252.0,101.98,256.0,2507.0,25.36,375.0,151.76,342.0,2253.0,22.79,123.0,49.78,86.0,1734.0,17.54,Gujrat,Gujranwala,North/Central Punjab,2020
+2020-21,2020-21,district,Hafizabad,360.0,145.68,525.0,3601.0,36.43,360.0,145.68,525.0,3601.0,36.43,,,,,,Hafizabad,Gujranwala,North/Central Punjab,2020
+2020-21,2020-21,district,Islamabad,,,,,,91.0,36.83,58.0,1569.0,15.87,91.0,36.83,58.0,1568.0,15.87,Islamabad,Rawalpindi,North/Central Punjab,2020
+2020-21,2020-21,district,Jhang,672.0,271.94,902.0,3318.0,33.57,674.0,272.75,903.0,3310.0,33.49,2.0,0.81,1.0,705.0,7.13,Jhang,Faisalabad,North/Central Punjab,2020
+2020-21,2020-21,district,Jhelum,30.0,12.14,29.0,2390.0,24.18,200.0,80.93,116.0,1431.0,14.48,170.0,68.79,87.0,1262.0,12.77,Jhelum,Rawalpindi,North/Central Punjab,2020
+2020-21,2020-21,district,Kasur,338.0,136.78,478.0,3496.0,35.37,338.0,136.78,478.0,3496.0,35.37,,,,,,Kasur,Lahore,North/Central Punjab,2020
+2020-21,2020-21,district,Khanewal,562.0,227.43,759.0,3338.0,33.77,562.0,227.43,759.0,3338.0,33.77,,,,,,Khanewal,Multan,South Punjab,2020
+2020-21,2020-21,district,Khushab,270.0,109.26,255.0,2333.0,23.6,317.0,128.28,289.0,2250.0,22.76,47.0,19.02,34.0,1772.0,17.93,Khushab,Sargodha,North/Central Punjab,2020
+2020-21,2020-21,district,Lahore,104.0,42.09,135.0,3210.0,32.48,104.0,42.09,135.0,3210.0,32.48,,,,,,Lahore,Lahore,North/Central Punjab,2020
+2020-21,2020-21,district,Layyah,660.0,267.09,771.0,2885.0,29.19,679.0,274.78,777.0,2829.0,28.62,19.0,7.69,7.0,883.0,8.93,Layyah,D.G. Khan,South Punjab,2020
+2020-21,2020-21,district,Lodhran,421.0,170.37,576.0,3380.0,34.2,421.0,170.37,576.0,3380.0,34.2,,,,,,Lodhran,Multan,South Punjab,2020
+2020-21,2020-21,district,Mandi Bahauddin,322.0,130.31,391.0,3004.0,30.39,322.0,130.31,391.0,3004.0,30.39,,,,,0.0,M.B. Din,Gujranwala,North/Central Punjab,2020
+2020-21,2020-21,district,Mianwali,464.0,187.77,568.0,3023.0,30.58,522.0,211.24,581.0,2750.0,27.82,58.0,23.47,13.0,573.0,5.8,Mianwali,Sargodha,North/Central Punjab,2020
+2020-21,2020-21,district,Multan,412.0,166.73,569.0,3410.0,34.5,412.0,166.73,569.0,3410.0,34.5,,,,,,Multan,Multan,South Punjab,2020
+2020-21,2020-21,district,Muzaffargarh,636.0,257.38,812.0,3154.0,31.91,636.0,257.38,812.0,3154.0,31.91,,,,,,Muzaffargarh,D.G. Khan,South Punjab,2020
+2020-21,2020-21,district,Nankana Sahib,322.0,130.31,486.0,3732.0,37.76,322.0,130.31,486.0,3732.0,37.76,,,,,,Nankana Sahib,Lahore,North/Central Punjab,2020
+2020-21,2020-21,district,Narowal,218.0,88.22,245.0,2776.0,28.08,282.0,114.12,301.0,2638.0,26.69,64.0,25.9,56.0,2171.0,21.96,Narowal,Gujranwala,North/Central Punjab,2020
+2020-21,2020-21,district,Okara,375.0,151.75,571.0,3766.0,38.1,375.0,151.75,571.0,3766.0,38.1,,,,,,Okara,Sahiwal,North/Central Punjab,2020
+2020-21,2020-21,district,Pakpattan,275.0,111.29,405.0,3642.0,36.85,275.0,111.29,405.0,3642.0,36.85,,,,,,Pakpattan,Sahiwal,North/Central Punjab,2020
+2020-21,2020-21,district,Rahim Yar Khan,733.0,296.63,1037.0,3496.0,35.37,733.0,296.63,1037.0,3496.0,35.37,,,,,,Rahim Yar Khan,Bahawalpur,South Punjab,2020
+2020-21,2020-21,district,Rajanpur,486.0,196.67,681.0,3461.0,35.01,496.0,200.72,683.0,3401.0,34.41,10.0,4.05,2.0,479.0,4.85,Rajan Pur,D.G. Khan,South Punjab,2020
+2020-21,2020-21,district,Rawalpindi,2.0,0.81,2.0,1866.0,18.88,383.0,154.99,256.0,1655.0,16.74,381.0,154.18,255.0,1654.0,16.73,Rawalpindi,Rawalpindi,North/Central Punjab,2020
+2020-21,2020-21,district,Sahiwal,307.0,124.24,440.0,3539.0,35.8,307.0,124.24,440.0,3539.0,35.8,,,,,,Sahiwal,Sahiwal,North/Central Punjab,2020
+2020-21,2020-21,district,Sargodha,513.0,207.6,617.0,2970.0,30.05,513.0,207.6,617.0,2970.0,30.05,,,,,,Sargodha,Sargodha,North/Central Punjab,2020
+2020-21,2020-21,district,Sheikhupura,515.0,208.41,683.0,3278.0,33.16,515.0,208.41,683.0,3278.0,33.16,,,,,,Sheikhupura,Lahore,North/Central Punjab,2020
+2020-21,2020-21,district,Sialkot,422.0,170.77,491.0,2874.0,29.08,422.0,170.77,491.0,2874.0,29.08,,,,,0.0,Sialkot,Gujranwala,North/Central Punjab,2020
+2020-21,2020-21,district,Toba Tek Singh,386.0,156.21,542.0,3468.0,35.09,386.0,156.21,542.0,3468.0,35.09,,,,,,T.T. Singh,Faisalabad,North/Central Punjab,2020
+2020-21,2020-21,district,Vehari,479.0,193.84,676.0,3488.0,35.29,479.0,193.84,676.0,3488.0,35.29,,,,,,Vehari,Multan,South Punjab,2020
+2020-21,2020-21,province,Punjab,14826.0,5999.76,19693.7,3283.0,33.21,16670.0,6745.99,20900.0,3098.0,31.34,1844.0,746.23,1206.34,1616.0,16.35,PUNJAB,Punjab,Punjab,2020
+2021-22,2020-21,district,Attock,8.0,3.24,9.25,2858.0,28.91,502.0,23.15,359.0,1767.0,17.88,494.0,199.91,349.75,1750.0,17.7,Attock,Rawalpindi,North/Central Punjab,2020
+2021-22,2020-21,district,Bahawalnagar,1052.0,425.72,1583.89,3720.0,37.64,1055.0,426.93,1587.15,3718.0,37.61,3.0,1.21,3.26,2686.0,27.17,Bahawalnagar,Bahawalpur,South Punjab,2020
+2021-22,2020-21,district,Bahawalpur,744.0,301.08,1002.91,3331.0,33.7,744.0,301.08,1002.91,3331.0,33.7,,,,,,Bahawalpur,Bahawalpur,South Punjab,2020
+2021-22,2020-21,district,Bhakkar,460.0,186.15,524.03,2815.0,28.48,466.0,188.58,525.74,2787.0,28.2,6.0,2.43,1.71,705.0,7.13,Bhakkar,Sargodha,North/Central Punjab,2020
+2021-22,2020-21,district,Chakwal,7.0,2.83,7.63,2693.0,27.25,383.0,154.99,260.75,1682.0,17.02,376.0,152.16,253.12,1664.0,16.83,Chakwal,Rawalpindi,North/Central Punjab,2020
+2021-22,2020-21,district,Chiniot,253.0,102.38,341.25,3333.0,33.72,253.0,102.38,341.25,3333.0,33.72,,,,,,Chiniot,Faisalabad,North/Central Punjab,2020
+2021-22,2020-21,district,Dera Ghazi Khan,577.0,233.5,760.26,3256.0,32.94,577.0,233.5,760.26,3256.0,32.94,,,,,,D.G. Khan,D.G. Khan,South Punjab,2020
+2021-22,2020-21,district,Faisalabad,629.0,254.54,844.62,3318.0,33.57,629.0,254.54,844.62,3318.0,33.57,,,,,,Faisalabad,Faisalabad,North/Central Punjab,2020
+2021-22,2020-21,district,Gujranwala,560.0,226.62,719.71,3176.0,32.13,560.0,226.62,719.71,3176.0,32.13,,,,,,Gujranwala,Gujranwala,North/Central Punjab,2020
+2021-22,2020-21,district,Gujrat,252.0,101.98,255.63,2507.0,25.36,375.0,151.76,341.93,2253.0,22.79,123.0,49.78,86.3,1734.0,17.54,Gujrat,Gujranwala,North/Central Punjab,2020
+2021-22,2020-21,district,Hafizabad,360.0,145.68,524.59,3601.0,36.43,360.0,145.68,524.59,3601.0,36.43,,,,,,Hafizabad,Gujranwala,North/Central Punjab,2020
+2021-22,2020-21,district,Islamabad,,,,,,91.0,36.83,57.76,1569.0,15.87,91.0,36.83,57.76,1569.0,15.87,Islamabad,Rawalpindi,North/Central Punjab,2020
+2021-22,2020-21,district,Jhang,672.0,271.94,902.36,3318.0,33.57,674.0,272.75,902.93,3310.0,33.49,2.0,0.81,0.57,705.0,7.13,Jhang,Faisalabad,North/Central Punjab,2020
+2021-22,2020-21,district,Jhelum,30.0,12.14,29.02,2390.0,24.18,200.0,80.93,115.86,1431.0,14.48,170.0,68.79,86.84,1262.0,12.77,Jehlum,Rawalpindi,North/Central Punjab,2020
+2021-22,2020-21,district,Kasur,338.0,136.78,478.2,3496.0,35.37,338.0,136.78,478.2,3496.0,35.37,,,,,,Kasur,Lahore,North/Central Punjab,2020
+2021-22,2020-21,district,Khanewal,562.0,227.43,759.15,3338.0,33.77,562.0,227.43,759.15,3338.0,33.77,,,,,,Khanewal,Multan,South Punjab,2020
+2021-22,2020-21,district,Khushab,270.0,109.26,254.88,2333.0,23.6,317.0,128.28,288.59,2250.0,22.76,47.0,19.02,33.71,1772.0,17.93,Khushab,Sargodha,North/Central Punjab,2020
+2021-22,2020-21,district,Lahore,104.0,42.09,135.12,3210.0,32.48,104.0,42.09,135.12,3210.0,32.48,,,,,,Lahore,Lahore,North/Central Punjab,2020
+2021-22,2020-21,district,Layyah,660.0,267.09,770.62,2885.0,29.19,679.0,274.78,777.41,2829.0,28.62,19.0,7.69,6.79,883.0,8.93,Layyah,D.G. Khan,South Punjab,2020
+2021-22,2020-21,district,Lodhran,421.0,170.37,575.93,3380.0,34.2,421.0,170.37,575.93,3380.0,34.2,,,,,,Lodhran,Multan,South Punjab,2020
+2021-22,2020-21,district,Mandi Bahauddin,322.0,130.31,391.42,3004.0,30.39,322.0,130.31,391.42,3004.0,30.39,,,,,,M.B.Din,Gujranwala,North/Central Punjab,2020
+2021-22,2020-21,district,Mianwali,464.0,187.77,567.56,3023.0,30.58,522.0,211.24,581.02,2750.0,27.82,58.0,23.47,13.46,573.0,5.8,Mianwali,Sargodha,North/Central Punjab,2020
+2021-22,2020-21,district,Multan,412.0,166.73,568.56,3410.0,34.5,412.0,166.73,568.56,3410.0,34.5,,,,,,Multan,Multan,South Punjab,2020
+2021-22,2020-21,district,Muzaffargarh,636.0,257.38,811.79,3154.0,31.91,636.0,257.38,811.79,3154.0,31.91,,,,,,Muzzafargargh,D.G. Khan,South Punjab,2020
+2021-22,2020-21,district,Nankana Sahib,322.0,130.31,486.35,3732.0,37.76,322.0,130.31,486.35,3732.0,37.76,,,,,,Nankana Sahib,Lahore,North/Central Punjab,2020
+2021-22,2020-21,district,Narowal,218.0,88.22,244.86,2776.0,28.08,282.0,114.12,301.08,2638.0,26.69,64.0,25.9,56.22,2171.0,21.96,Narowal,Gujranwala,North/Central Punjab,2020
+2021-22,2020-21,district,Okara,375.0,151.75,571.5,3766.0,38.1,375.0,151.75,571.5,3766.0,38.1,,,,,,Okara,Sahiwal,North/Central Punjab,2020
+2021-22,2020-21,district,Pakpattan,275.0,111.29,405.35,3642.0,36.85,275.0,111.29,405.35,3642.0,36.85,,,,,,Pakpattan,Sahiwal,North/Central Punjab,2020
+2021-22,2020-21,district,Rahim Yar Khan,733.0,296.63,1037.05,3496.0,35.37,733.0,296.93,1037.05,3496.0,35.37,,,,,,R.Y. Khan,Bahawalpur,South Punjab,2020
+2021-22,2020-21,district,Rajanpur,486.0,196.67,680.59,3461.0,35.01,496.0,200.72,682.53,3401.0,34.41,10.0,4.05,1.94,479.0,4.85,Rajan Pur,D.G. Khan,South Punjab,2020
+2021-22,2020-21,district,Rawalpindi,2.0,0.81,1.51,1866.0,18.88,383.0,154.99,256.48,1655.0,16.74,381.0,154.18,254.97,1654.0,16.73,Rawalpindi,Rawalpindi,North/Central Punjab,2020
+2021-22,2020-21,district,Sahiwal,307.0,124.24,439.62,3539.0,35.8,307.0,124.24,439.62,3539.0,35.8,,,,,,Sahiwal,Sahiwal,North/Central Punjab,2020
+2021-22,2020-21,district,Sargodha,513.0,207.6,616.63,2970.0,30.05,513.0,59.89,616.63,2970.0,30.05,,,,,,Sargodha,Sargodha,North/Central Punjab,2020
+2021-22,2020-21,district,Sheikhupura,515.0,208.41,683.1,3278.0,33.16,515.0,208.41,683.1,3278.0,33.16,,,,,,Sheikhupura,Lahore,North/Central Punjab,2020
+2021-22,2020-21,district,Sialkot,422.0,170.77,490.87,2874.0,29.08,422.0,170.77,490.87,2874.0,29.08,,,,,,Sialkot,Gujranwala,North/Central Punjab,2020
+2021-22,2020-21,district,Toba Tek Singh,386.0,156.21,541.79,3468.0,35.09,386.0,156.21,541.79,3468.0,35.09,,,,,,T.T. Singh,Faisalabad,North/Central Punjab,2020
+2021-22,2020-21,district,Vehari,479.0,193.84,676.16,3488.0,35.29,479.0,193.84,676.16,3488.0,35.29,,,,,,Vehari,Multan,South Punjab,2020
+2021-22,2020-21,province,Punjab,14826.0,5999.76,19694.0,3283.0,33.21,16670.0,6745.99,20900.0,3098.0,31.34,1844.0,746.2,1206.4,1616.0,16.36,THE PUNJAB,Punjab,Punjab,2020
+2021-22,2021-22,district,Attock,14.0,5.67,18.81,3320.0,33.59,452.0,182.92,310.34,1697.0,17.17,438.0,177.25,291.53,1645.0,16.64,Attock,Rawalpindi,North/Central Punjab,2021
+2021-22,2021-22,district,Bahawalnagar,1048.0,424.1,1512.47,3566.0,36.08,1050.0,424.91,1513.89,3562.0,36.04,2.0,0.81,1.42,1754.0,17.75,Bahawalnagar,Bahawalpur,South Punjab,2021
+2021-22,2021-22,district,Bahawalpur,731.0,295.82,1052.06,3556.0,35.98,731.0,295.82,1052.06,3556.0,35.98,,,,,,Bahawalpur,Bahawalpur,South Punjab,2021
+2021-22,2021-22,district,Bhakkar,443.0,179.27,474.72,2648.0,26.79,445.0,180.08,475.43,2640.0,26.71,2.0,0.81,0.71,878.0,8.88,Bhakkar,Sargodha,North/Central Punjab,2021
+2021-22,2021-22,district,Chakwal,16.0,6.47,21.19,3273.0,33.11,372.0,150.53,252.02,1673.0,16.93,356.0,144.06,230.83,1602.0,16.21,Chakwal,Rawalpindi,North/Central Punjab,2021
+2021-22,2021-22,district,Chiniot,239.0,96.72,331.92,3432.0,34.72,239.0,96.72,331.92,3432.0,34.72,,,,,,Chiniot,Faisalabad,North/Central Punjab,2021
+2021-22,2021-22,district,Dera Ghazi Khan,588.0,237.95,755.46,3175.0,32.12,588.0,237.95,755.46,3175.0,32.12,,,,,,D.G. Khan,D.G. Khan,South Punjab,2021
+2021-22,2021-22,district,Faisalabad,595.0,240.78,788.73,3276.0,33.14,595.0,240.78,788.73,3276.0,33.14,,,,,,Faisalabad,Faisalabad,North/Central Punjab,2021
+2021-22,2021-22,district,Gujranwala,570.0,230.67,685.14,2970.0,30.05,570.0,230.67,685.14,2970.0,30.05,,,,,,Gujranwala,Gujranwala,North/Central Punjab,2021
+2021-22,2021-22,district,Gujrat,260.0,105.22,232.54,2210.0,22.36,388.0,157.02,321.88,2050.0,20.74,128.0,51.8,89.34,1725.0,17.45,Gujrat,Gujranwala,North/Central Punjab,2021
+2021-22,2021-22,district,Hafizabad,363.0,146.9,483.81,3293.0,33.32,363.0,146.9,483.81,3293.0,33.32,,,,,,Hafizabad,Gujranwala,North/Central Punjab,2021
+2021-22,2021-22,district,Islamabad,,,,,,81.0,32.78,59.68,1821.0,18.42,81.0,32.78,59.68,1821.0,18.42,Islamabad,Rawalpindi,North/Central Punjab,2021
+2021-22,2021-22,district,Jhang,632.0,255.76,810.73,3170.0,32.07,632.0,255.76,810.73,3170.0,32.07,,,,,,Jhang,Faisalabad,North/Central Punjab,2021
+2021-22,2021-22,district,Jhelum,35.0,14.16,40.59,2865.0,28.99,191.0,77.29,152.22,1970.0,19.93,156.0,63.13,111.63,1768.0,17.89,Jehlum,Rawalpindi,North/Central Punjab,2021
+2021-22,2021-22,district,Kasur,321.0,129.9,406.26,3127.0,31.64,321.0,129.9,406.26,3127.0,31.64,,,,,,Kasur,Lahore,North/Central Punjab,2021
+2021-22,2021-22,district,Khanewal,531.0,214.88,792.89,3690.0,37.33,531.0,214.88,792.89,3690.0,37.33,,,,,,Khanewal,Multan,South Punjab,2021
+2021-22,2021-22,district,Khushab,299.0,121.0,264.79,2188.0,22.14,344.0,139.21,287.97,2069.0,20.93,45.0,18.21,23.18,1273.0,12.88,Khushab,Sargodha,North/Central Punjab,2021
+2021-22,2021-22,district,Lahore,108.0,43.71,150.12,3435.0,34.75,108.0,43.71,150.12,3435.0,34.75,,,,,,Lahore,Lahore,North/Central Punjab,2021
+2021-22,2021-22,district,Layyah,675.0,273.16,817.83,2994.0,30.29,675.0,273.16,817.83,2994.0,30.29,,,,,,Layyah,D.G. Khan,South Punjab,2021
+2021-22,2021-22,district,Lodhran,409.0,165.51,622.83,3763.0,38.07,409.0,165.51,622.83,3763.0,38.07,,,,,,Lodhran,Multan,South Punjab,2021
+2021-22,2021-22,district,Mandi Bahauddin,314.0,127.07,355.7,2799.0,28.32,314.0,127.07,355.7,2799.0,28.32,,,,,,M.B.Din,Gujranwala,North/Central Punjab,2021
+2021-22,2021-22,district,Mianwali,449.0,181.7,525.87,2894.0,29.28,495.0,200.32,539.96,2695.0,27.27,46.0,18.62,14.09,757.0,7.66,Mianwali,Sargodha,North/Central Punjab,2021
+2021-22,2021-22,district,Multan,437.0,176.84,642.04,3631.0,36.73,437.0,176.84,642.04,3631.0,36.73,,,,,,Multan,Multan,South Punjab,2021
+2021-22,2021-22,district,Muzaffargarh,599.0,242.4,736.05,3036.0,30.72,599.0,242.4,736.05,3036.0,30.72,,,,,,Muzzafargargh,D.G. Khan,South Punjab,2021
+2021-22,2021-22,district,Nankana Sahib,310.0,125.45,427.18,3405.0,34.45,310.0,125.45,427.18,3405.0,34.45,,,,,,Nankana Sahib,Lahore,North/Central Punjab,2021
+2021-22,2021-22,district,Narowal,277.0,112.1,260.71,2326.0,23.53,305.0,123.43,279.72,2266.0,22.93,28.0,11.33,19.01,1677.0,16.97,Narowal,Gujranwala,North/Central Punjab,2021
+2021-22,2021-22,district,Okara,329.0,133.14,502.58,3775.0,38.19,329.0,133.14,502.58,3775.0,38.19,,,,,,Okara,Sahiwal,North/Central Punjab,2021
+2021-22,2021-22,district,Pakpattan,232.0,93.89,323.5,3446.0,34.86,232.0,93.89,323.5,3446.0,34.86,,,,,,Pakpattan,Sahiwal,North/Central Punjab,2021
+2021-22,2021-22,district,Rahim Yar Khan,685.0,277.2,1028.05,3709.0,37.52,685.0,277.2,1028.05,3709.0,37.52,,,,,,R.Y. Khan,Bahawalpur,South Punjab,2021
+2021-22,2021-22,district,Rajanpur,474.0,191.82,668.15,3483.0,35.24,479.0,193.84,672.21,3468.0,35.09,5.0,2.02,4.06,2007.0,20.3,Rajan Pur,D.G. Khan,South Punjab,2021
+2021-22,2021-22,district,Rawalpindi,9.0,3.64,10.39,2853.0,28.86,395.0,159.85,311.16,1946.0,19.69,386.0,156.21,300.77,1925.0,19.48,Rawalpindi,Rawalpindi,North/Central Punjab,2021
+2021-22,2021-22,district,Sahiwal,279.0,112.91,384.91,3409.0,34.49,279.0,112.91,384.91,3409.0,34.49,,,,,,Sahiwal,Sahiwal,North/Central Punjab,2021
+2021-22,2021-22,district,Sargodha,482.0,195.05,545.62,2797.0,28.3,482.0,195.05,545.62,2797.0,28.3,,,,,,Sargodha,Sargodha,North/Central Punjab,2021
+2021-22,2021-22,district,Sheikhupura,546.0,220.95,669.18,3029.0,30.64,546.0,220.95,669.18,3029.0,30.64,,,,,,Sheikhupura,Lahore,North/Central Punjab,2021
+2021-22,2021-22,district,Sialkot,458.0,185.34,462.4,2495.0,25.24,458.0,185.34,462.4,2495.0,25.24,,,,,,Sialkot,Gujranwala,North/Central Punjab,2021
+2021-22,2021-22,district,Toba Tek Singh,334.0,135.16,451.3,3339.0,33.78,334.0,135.16,451.3,3339.0,33.78,,,,,,T.T. Singh,Faisalabad,North/Central Punjab,2021
+2021-22,2021-22,district,Vehari,446.0,180.49,629.04,3485.0,35.26,446.0,180.49,629.04,3485.0,35.26,,,,,,Vehari,Multan,South Punjab,2021
+2021-22,2021-22,province,Punjab,14537.0,5882.8,18886.0,3210.0,32.48,16210.0,6559.83,20032.0,3053.0,30.89,1673.0,677.03,1146.25,1693.0,17.13,THE PUNJAB,Punjab,Punjab,2021
+2023-24,2022-23,district,Attock,17.0,6.9,24.6,3574.0,36.2,470.0,190.2,348.2,1831.0,18.5,453.0,183.3,323.6,1765.0,17.9,Attock,Rawalpindi,North/Central Punjab,2022
+2023-24,2022-23,district,Bahawalnagar,1044.0,422.5,1561.8,3697.0,37.4,1046.0,423.3,1563.0,3693.0,37.4,2.0,0.8,1.2,1507.0,15.3,Bahawalnagar,Bahawalpur,South Punjab,2022
+2023-24,2022-23,district,Bahawalpur,711.0,287.7,1073.6,3731.0,37.8,711.0,287.7,1073.6,3731.0,37.8,,,,,,Bahawalpur,Bahawalpur,South Punjab,2022
+2023-24,2022-23,district,Bhakkar,401.0,162.3,470.9,2902.0,29.4,403.0,163.1,471.7,2892.0,29.3,2.0,0.8,0.7,902.0,9.1,Bhakkar,Sargodha,North/Central Punjab,2022
+2023-24,2022-23,district,Chakwal,14.0,5.7,19.2,3381.0,34.2,249.0,100.8,178.5,1771.0,17.9,235.0,95.1,159.3,1675.0,17.0,Chakwal,Rawalpindi,North/Central Punjab,2022
+2023-24,2022-23,district,Chiniot,243.0,98.3,368.0,3742.0,37.9,243.0,98.3,368.0,3742.0,37.9,,,,,,Chiniot,Faisalabad,North/Central Punjab,2022
+2023-24,2022-23,district,Dera Ghazi Khan,545.0,220.6,739.5,3353.0,33.9,545.0,220.6,739.5,3353.0,33.9,,,,,,D.G. Khan,D.G. Khan,South Punjab,2022
+2023-24,2022-23,district,Faisalabad,576.0,233.1,852.9,3659.0,37.0,576.0,233.1,852.9,3659.0,37.0,,,,,,Faisalabad,Faisalabad,North/Central Punjab,2022
+2023-24,2022-23,district,Gujranwala,401.0,162.3,544.6,3356.0,34.0,401.0,162.3,544.6,3356.0,34.0,,,,,,Gujranwala,Gujranwala,North/Central Punjab,2022
+2023-24,2022-23,district,Gujrat,279.0,112.9,281.2,2491.0,25.2,394.0,159.4,363.4,2279.0,23.1,115.0,46.5,82.2,1766.0,17.9,Gujrat,Gujranwala,North/Central Punjab,2022
+2023-24,2022-23,district,Hafizabad,373.0,150.9,595.5,3945.0,39.9,373.0,150.9,595.5,3945.0,39.9,,,,,,Hafizabad,Gujranwala,North/Central Punjab,2022
+2023-24,2022-23,district,Islamabad,,,,,,82.0,33.2,64.2,1934.0,19.6,82.0,33.2,64.2,1934.0,19.6,Islamabad,Rawalpindi,North/Central Punjab,2022
+2023-24,2022-23,district,Jhang,651.0,263.4,934.3,3547.0,35.9,651.0,263.4,934.3,3547.0,35.9,,,,,,Jhang,Faisalabad,North/Central Punjab,2022
+2023-24,2022-23,district,Jhelum,36.0,14.6,44.3,3039.0,30.8,211.0,85.4,193.9,2270.0,23.0,175.0,70.8,149.6,2112.0,21.4,Jhelum,Rawalpindi,North/Central Punjab,2022
+2023-24,2022-23,district,Kasur,315.0,127.5,434.3,3407.0,34.5,315.0,127.5,434.3,3407.0,34.5,,,,,,Kasur,Lahore,North/Central Punjab,2022
+2023-24,2022-23,district,Khanewal,480.0,194.3,726.9,3742.0,37.9,480.0,194.3,726.9,3742.0,37.9,,,,,,Khanewal,Multan,South Punjab,2022
+2023-24,2022-23,district,Khushab,268.0,108.5,270.5,2494.0,25.2,304.0,123.0,290.8,2363.0,23.9,36.0,14.6,20.3,1392.0,14.1,Khushab,Sargodha,North/Central Punjab,2022
+2023-24,2022-23,district,Kot Addu,230.0,93.1,269.8,2899.0,29.3,230.0,93.1,269.8,2899.0,29.3,,,,,,Kot Addu,D.G. Khan,South Punjab,2022
+2023-24,2022-23,district,Lahore,113.0,45.7,159.6,3490.0,35.3,113.0,45.7,159.6,3490.0,35.3,,,,,,Lahore,Lahore,North/Central Punjab,2022
+2023-24,2022-23,district,Layyah,671.0,271.5,837.9,3086.0,31.2,671.0,271.5,837.9,3086.0,31.2,,,,,,Layyah,D.G. Khan,South Punjab,2022
+2023-24,2022-23,district,Lodhran,384.0,155.4,594.7,3827.0,38.7,384.0,155.4,594.7,3827.0,38.7,,,,,,Lodhran,Multan,South Punjab,2022
+2023-24,2022-23,district,Mandi Bahauddin,330.0,133.5,432.4,3238.0,32.8,330.0,133.5,432.4,3238.0,32.8,,,,,,M.B.Din,Gujranwala,North/Central Punjab,2022
+2023-24,2022-23,district,Mianwali,428.0,173.2,570.3,3292.0,33.3,470.0,190.2,588.5,3094.0,31.3,42.0,17.0,18.2,1069.0,10.8,Mianwali,Sargodha,North/Central Punjab,2022
+2023-24,2022-23,district,Multan,428.0,173.2,641.5,3704.0,37.5,428.0,173.2,641.5,3704.0,37.5,,,,,,Multan,Multan,South Punjab,2022
+2023-24,2022-23,district,Murree,,,,,,14.0,5.7,8.5,1494.0,15.1,14.0,5.7,8.5,1494.0,15.1,Muree,Rawalpindi,North/Central Punjab,2022
+2023-24,2022-23,district,Muzaffargarh,349.0,141.2,461.0,3264.0,33.0,349.0,141.2,461.0,3264.0,33.0,,,,,,Muzzafargargh,D.G. Khan,South Punjab,2022
+2023-24,2022-23,district,Nankana Sahib,318.0,128.7,456.0,3544.0,35.9,318.0,128.7,456.0,3544.0,35.9,,,,,,Nankana Sahib,Lahore,North/Central Punjab,2022
+2023-24,2022-23,district,Narowal,294.0,119.0,353.7,2973.0,30.1,312.0,126.3,364.8,2889.0,29.2,18.0,7.3,11.1,1522.0,15.4,Narowal,Gujranwala,North/Central Punjab,2022
+2023-24,2022-23,district,Okara,319.0,129.1,506.4,3923.0,39.7,319.0,129.1,506.4,3923.0,39.7,,,,,,Okara,Sahiwal,North/Central Punjab,2022
+2023-24,2022-23,district,Pakpattan,211.0,85.4,324.8,3804.0,38.5,211.0,85.4,324.8,3804.0,38.5,,,,,,Pakpattan,Sahiwal,North/Central Punjab,2022
+2023-24,2022-23,district,Rahim Yar Khan,715.0,289.3,1093.7,3780.0,38.2,715.0,289.3,1093.7,3780.0,38.2,,,,,,Rahim Yar Khan,Bahawalpur,South Punjab,2022
+2023-24,2022-23,district,Rajanpur,452.0,182.9,644.0,3521.0,35.6,458.0,185.3,649.1,3503.0,35.4,6.0,2.4,5.1,2104.0,21.3,Rajan Pur,D.G. Khan,South Punjab,2022
+2023-24,2022-23,district,Rawalpindi,11.0,4.5,13.2,2970.0,30.1,402.0,162.7,340.6,2094.0,21.2,391.0,158.2,327.4,2069.0,20.9,Rawalpindi,Rawalpindi,North/Central Punjab,2022
+2023-24,2022-23,district,Sahiwal,275.0,111.3,407.8,3664.0,37.1,275.0,111.3,407.8,3664.0,37.1,,,,,,Sahiwal,Sahiwal,North/Central Punjab,2022
+2023-24,2022-23,district,Sargodha,496.0,200.7,630.1,3139.0,31.8,496.0,200.7,630.1,3139.0,31.8,,,,,,Sargodha,Sargodha,North/Central Punjab,2022
+2023-24,2022-23,district,Sheikhupura,564.0,228.2,755.5,3310.0,33.5,564.0,228.2,755.5,3310.0,33.5,,,,,,Sheikhupura,Lahore,North/Central Punjab,2022
+2023-24,2022-23,district,Sialkot,470.0,190.2,565.1,2971.0,30.1,470.0,190.2,565.1,2971.0,30.1,,,,,,Sialkot,Gujranwala,North/Central Punjab,2022
+2023-24,2022-23,district,Talagang,4.0,1.6,5.4,3317.0,33.6,132.0,53.4,94.2,1763.0,17.8,128.0,51.8,88.8,1715.0,17.4,Talagang,Rawalpindi,North/Central Punjab,2022
+2023-24,2022-23,district,Toba Tek Singh,322.0,130.3,470.5,3611.0,36.5,322.0,130.3,470.5,3611.0,36.5,,,,,,T.T. Singh,Faisalabad,North/Central Punjab,2022
+2023-24,2022-23,district,Vehari,395.0,159.9,594.2,3718.0,37.6,395.0,159.9,594.2,3718.0,37.6,,,,,,Vehari,Multan,South Punjab,2022
+2023-24,2022-23,district,Wazirabad,182.0,73.7,235.0,3191.0,32.3,182.0,73.7,235.0,3191.0,32.3,,,,,,Wazirabad,Gujranwala,North/Central Punjab,2022
+2023-24,2022-23,province,Punjab,14315.0,5793.0,19965.0,3447.0,34.9,16014.0,6481.0,21225.0,3276.0,33.1,1699.0,688.0,1260.0,1833.0,18.5,PUNJAB,Punjab,Punjab,2022
+2023-24,2023-24,district,Attock,18.0,7.3,28.8,3951.0,40.0,480.0,194.3,374.9,1930.0,19.5,462.0,187.0,346.1,1851.0,18.7,Attock,Rawalpindi,North/Central Punjab,2023
+2023-24,2023-24,district,Bahawalnagar,1109.0,448.8,1722.1,3837.0,38.8,1112.0,450.0,1724.2,3831.0,38.8,3.0,1.2,2.1,1730.0,17.5,Bahawalnagar,Bahawalpur,South Punjab,2023
+2023-24,2023-24,district,Bahawalpur,791.0,320.1,1229.2,3840.0,38.9,791.0,320.1,1229.2,3840.0,38.9,,,,,,Bahawalpur,Bahawalpur,South Punjab,2023
+2023-24,2023-24,district,Bhakkar,464.0,187.8,549.2,2925.0,29.6,468.0,189.4,550.6,2907.0,29.4,4.0,1.6,1.4,859.0,8.7,Bhakkar,Sargodha,North/Central Punjab,2023
+2023-24,2023-24,district,Chakwal,15.0,6.1,15.2,2504.0,25.3,266.0,107.6,248.0,2304.0,23.3,251.0,101.6,232.8,2292.0,23.2,Chakwal,Rawalpindi,North/Central Punjab,2023
+2023-24,2023-24,district,Chiniot,269.0,108.9,418.5,3844.0,38.9,269.0,108.9,418.5,3844.0,38.9,,,,,,Chiniot,Faisalabad,North/Central Punjab,2023
+2023-24,2023-24,district,Dera Ghazi Khan,613.0,248.1,912.1,3677.0,37.2,613.0,248.1,912.1,3677.0,37.2,,,,,,D.G. Khan,D.G. Khan,South Punjab,2023
+2023-24,2023-24,district,Faisalabad,653.0,264.3,994.7,3764.0,38.1,653.0,264.3,994.7,3764.0,38.1,,,,,,Faisalabad,Faisalabad,North/Central Punjab,2023
+2023-24,2023-24,district,Gujranwala,409.0,165.5,578.7,3496.0,35.4,409.0,165.5,578.7,3496.0,35.4,,,,,,Gujranwala,Gujranwala,North/Central Punjab,2023
+2023-24,2023-24,district,Gujrat,281.0,113.7,294.4,2589.0,26.2,398.0,161.1,375.8,2333.0,23.6,117.0,47.4,81.4,1719.0,17.4,Gujrat,Gujranwala,North/Central Punjab,2023
+2023-24,2023-24,district,Hafizabad,389.0,157.4,548.8,3486.0,35.3,389.0,157.4,548.8,3486.0,35.3,,,,,,Hafizabad,Gujranwala,North/Central Punjab,2023
+2023-24,2023-24,district,Islamabad,,,,,,49.0,19.8,48.2,2430.0,24.6,49.0,19.8,48.2,2430.0,24.6,Islamabad,Rawalpindi,North/Central Punjab,2023
+2023-24,2023-24,district,Jhang,720.0,291.4,1093.3,3752.0,38.0,720.0,291.4,1093.3,3752.0,38.0,,,,,,Jhang,Faisalabad,North/Central Punjab,2023
+2023-24,2023-24,district,Jhelum,36.0,14.6,46.6,3200.0,32.4,218.0,88.2,210.6,2387.0,24.2,182.0,73.7,164.0,2227.0,22.5,Jhelum,Rawalpindi,North/Central Punjab,2023
+2023-24,2023-24,district,Kasur,361.0,146.1,546.1,3738.0,37.8,361.0,146.1,546.1,3738.0,37.8,,,,,0.0,Kasur,Lahore,North/Central Punjab,2023
+2023-24,2023-24,district,Khanewal,533.0,215.7,844.9,3917.0,39.6,533.0,215.7,844.9,3917.0,39.6,,,,,,Khanewal,Multan,South Punjab,2023
+2023-24,2023-24,district,Khushab,277.0,112.1,265.7,2370.0,24.0,315.0,127.5,290.5,2279.0,23.1,38.0,15.4,24.8,1615.0,16.3,Khushab,Sargodha,North/Central Punjab,2023
+2023-24,2023-24,district,Kot Addu,246.0,99.6,343.5,3451.0,34.9,246.0,99.6,343.5,3451.0,34.9,,,,,,Kot Addu,D.G. Khan,South Punjab,2023
+2023-24,2023-24,district,Lahore,120.0,48.6,180.6,3719.0,37.6,120.0,48.6,180.6,3719.0,37.6,,,,,,Lahore,Lahore,North/Central Punjab,2023
+2023-24,2023-24,district,Layyah,678.0,274.4,839.4,3059.0,31.0,678.0,274.4,839.4,3059.0,31.0,,,,,,Layyah,D.G. Khan,South Punjab,2023
+2023-24,2023-24,district,Lodhran,419.0,169.6,671.6,3961.0,40.1,419.0,169.6,671.6,3961.0,40.1,,,,,,Lodhran,Multan,South Punjab,2023
+2023-24,2023-24,district,Mandi Bahauddin,349.0,141.2,446.0,3158.0,32.0,349.0,141.2,446.0,3158.0,32.0,,,,,,M.B.Din,Gujranwala,North/Central Punjab,2023
+2023-24,2023-24,district,Mianwali,460.0,186.2,597.6,3210.0,32.5,506.0,204.8,610.0,2979.0,30.1,46.0,18.6,12.4,664.0,6.7,Mianwali,Sargodha,North/Central Punjab,2023
+2023-24,2023-24,district,Multan,463.0,187.4,738.4,3941.0,39.9,463.0,187.4,738.4,3941.0,39.9,,,,,,Multan,Multan,South Punjab,2023
+2023-24,2023-24,district,Murree,,,,,,13.0,5.3,8.1,1547.0,15.7,13.0,5.3,8.1,1547.0,15.7,Muree,Rawalpindi,North/Central Punjab,2023
+2023-24,2023-24,district,Muzaffargarh,380.0,153.8,546.9,3556.0,36.0,380.0,153.8,546.9,3556.0,36.0,,,,,,Muzzafargargh,D.G. Khan,South Punjab,2023
+2023-24,2023-24,district,Nankana Sahib,340.0,137.6,534.2,3883.0,39.3,340.0,137.6,534.2,3883.0,39.3,,,,,,Nankana Sahib,Lahore,North/Central Punjab,2023
+2023-24,2023-24,district,Narowal,301.0,121.8,325.7,2674.0,27.1,316.0,127.9,332.4,2600.0,26.3,15.0,6.1,6.8,1114.0,11.3,Narowal,Gujranwala,North/Central Punjab,2023
+2023-24,2023-24,district,Okara,386.0,156.2,659.8,4224.0,42.7,386.0,156.2,659.8,4224.0,42.7,,,,,,Okara,Sahiwal,North/Central Punjab,2023
+2023-24,2023-24,district,Pakpattan,263.0,106.4,434.0,4077.0,41.3,263.0,106.4,434.0,4077.0,41.3,,,,,,Pakpattan,Sahiwal,North/Central Punjab,2023
+2023-24,2023-24,district,Rahim Yar Khan,857.0,346.8,1408.9,4062.0,41.1,857.0,346.8,1408.9,4062.0,41.1,,,,,,Rahim Yar Khan,Bahawalpur,South Punjab,2023
+2023-24,2023-24,district,Rajanpur,505.0,204.4,787.0,3851.0,39.0,509.0,206.0,790.6,3838.0,38.8,4.0,1.6,3.6,2224.0,22.5,Rajan Pur,D.G. Khan,South Punjab,2023
+2023-24,2023-24,district,Rawalpindi,11.0,4.5,12.6,2819.0,28.5,413.0,167.1,413.8,2476.0,25.1,402.0,162.7,401.2,2466.0,25.0,Rawalpindi,Rawalpindi,North/Central Punjab,2023
+2023-24,2023-24,district,Sahiwal,324.0,131.1,505.7,3857.0,39.0,324.0,131.1,505.7,3857.0,39.0,,,,,,Sahiwal,Sahiwal,North/Central Punjab,2023
+2023-24,2023-24,district,Sargodha,550.0,222.6,676.9,3041.0,30.8,550.0,222.6,676.9,3041.0,30.8,,,,,,Sargodha,Sargodha,North/Central Punjab,2023
+2023-24,2023-24,district,Sheikhupura,588.0,238.0,815.7,3428.0,34.7,588.0,238.0,815.7,3428.0,34.7,,,,,,Sheikhupura,Lahore,North/Central Punjab,2023
+2023-24,2023-24,district,Sialkot,492.0,199.1,592.0,2973.0,30.1,492.0,199.1,592.0,2973.0,30.1,,,,,,Sialkot,Gujranwala,North/Central Punjab,2023
+2023-24,2023-24,district,Talagang,6.0,2.4,6.6,2714.0,27.5,137.0,55.4,90.4,1631.0,16.5,131.0,53.0,83.8,1582.0,16.0,Talagang,Rawalpindi,North/Central Punjab,2023
+2023-24,2023-24,district,Toba Tek Singh,353.0,142.9,542.8,3800.0,38.4,353.0,142.9,542.8,3800.0,38.4,,,,,,T.T. Singh,Faisalabad,North/Central Punjab,2023
+2023-24,2023-24,district,Vehari,510.0,206.4,830.1,4022.0,40.7,510.0,206.4,830.1,4022.0,40.7,,,,,,Vehari,Multan,South Punjab,2023
+2023-24,2023-24,district,Wazirabad,187.0,75.7,242.4,3203.0,32.4,187.0,75.7,242.4,3203.0,32.4,,,,,,Wazirabad,Gujranwala,North/Central Punjab,2023
+2023-24,2023-24,province,Punjab,15726.0,6364.0,22826.0,3587.0,36.3,17443.0,7059.0,24243.0,3435.0,34.8,1717.0,695.0,1417.0,2039.0,20.6,PUNJAB,Punjab,Punjab,2023

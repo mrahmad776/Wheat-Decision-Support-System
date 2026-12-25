@@ -1,0 +1,15 @@
+check_group,metric_or_feature,statistic,p_value,status
+Multicollinearity (VIF),nitrogen_kg_ha,1.567,,PASS (<5)
+Multicollinearity (VIF),phosphorus_kg_ha,1.401,,PASS (<5)
+Multicollinearity (VIF),sowing_days_after_nov1,1.07,,PASS (<5)
+Multicollinearity (VIF),march_max_temp_c,4.049,,PASS (<5)
+Multicollinearity (VIF),seasonal_rainfall_mm,4.812,,PASS (<5)
+Multicollinearity (VIF),irrigation_count,1.837,,PASS (<5)
+Multicollinearity (VIF),season_start_year,1.044,,PASS (<5)
+Residual Normality (OLS),Shapiro-Wilk W (Skew / Excess Kurt),0.9916,0.0,"Skew=-0.36, Kurt=+0.36 | Near-Normal"
+Homoscedasticity (OLS),Breusch-Pagan LM p-value,418.31,0.00014,Mild Heteroscedasticity (use robust/bootstrap PI)
+Residual Normality (LMM),Shapiro-Wilk W (Skew / Excess Kurt),0.999,0.36947,"Skew=+0.06, Kurt=+0.14 | Near-Normal"
+Homoscedasticity (LMM),Breusch-Pagan LM p-value,336.83,0.83983,Homoscedastic
+Residual Normality (GAM),Shapiro-Wilk W (Skew / Excess Kurt),0.9993,0.75738,"Skew=+0.01, Kurt=+0.02 | Near-Normal"
+Homoscedasticity (GAM),Breusch-Pagan LM p-value,258.64,0.01442,Mild Heteroscedasticity (use robust/bootstrap PI)
+Influence Audit,Cook's Distance > 4/n (0.0020),0.0119,,"116 rows (5.94%), max D=0.0119 (<0.5 safe)"

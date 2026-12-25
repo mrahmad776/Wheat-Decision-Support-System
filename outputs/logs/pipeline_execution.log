@@ -1,0 +1,68 @@
+2026-12-25 22:08:49,527 | INFO | === STEP 1A: Extracting CRS Punjab Wheat PDFs ===
+2026-12-25 22:08:49,527 | INFO | Parsing FINAL RABI 2016-17.pdf (seasons 2015-16 & 2016-17)...
+2026-12-25 22:08:50,213 | INFO | Parsing Final Rabi Estimates 2018-19.pdf (seasons 2017-18 & 2018-19)...
+2026-12-25 22:08:50,896 | INFO | Parsing Final Rabi Estimates 2020-21.pdf (seasons 2019-20 & 2020-21)...
+2026-12-25 22:08:51,737 | INFO | Parsing Final Rabi Estimates 2021-22.pdf (seasons 2020-21 & 2021-22)...
+2026-12-25 22:08:52,637 | INFO | Parsing Final Rabi Estimates 2023-24.pdf (seasons 2022-23 & 2023-24)...
+2026-12-25 22:08:57,018 | INFO | Verified Report 2016-17 | Season 2015-16 | Districts=37 | Area Sum=17085.0 vs Punjab=17085.0 (diff=0.0) | Null Yields=0
+2026-12-25 22:08:57,018 | INFO | Verified Report 2016-17 | Season 2016-17 | Districts=37 | Area Sum=16458.0 vs Punjab=16458.0 (diff=0.0) | Null Yields=0
+2026-12-25 22:08:57,018 | INFO | Verified Report 2018-19 | Season 2017-18 | Districts=37 | Area Sum=16210.0 vs Punjab=16210.0 (diff=0.0) | Null Yields=0
+2026-12-25 22:08:57,023 | INFO | Verified Report 2018-19 | Season 2018-19 | Districts=37 | Area Sum=16052.0 vs Punjab=16052.0 (diff=0.0) | Null Yields=0
+2026-12-25 22:08:57,023 | INFO | Verified Report 2020-21 | Season 2019-20 | Districts=37 | Area Sum=16100.0 vs Punjab=16100.0 (diff=0.0) | Null Yields=0
+2026-12-25 22:08:57,023 | INFO | Verified Report 2020-21 | Season 2020-21 | Districts=37 | Area Sum=16670.0 vs Punjab=16670.0 (diff=0.0) | Null Yields=0
+2026-12-25 22:08:57,028 | INFO | Verified Report 2021-22 | Season 2020-21 | Districts=37 | Area Sum=16670.0 vs Punjab=16670.0 (diff=0.0) | Null Yields=0
+2026-12-25 22:08:57,029 | INFO | Verified Report 2021-22 | Season 2021-22 | Districts=37 | Area Sum=16210.0 vs Punjab=16210.0 (diff=0.0) | Null Yields=0
+2026-12-25 22:08:57,029 | INFO | Verified Report 2023-24 | Season 2022-23 | Districts=41 | Area Sum=16014.0 vs Punjab=16014.0 (diff=0.0) | Null Yields=0
+2026-12-25 22:08:57,032 | INFO | Verified Report 2023-24 | Season 2023-24 | Districts=41 | Area Sum=17443.0 vs Punjab=17443.0 (diff=0.0) | Null Yields=0
+2026-12-25 22:08:57,043 | INFO | Saved raw extracted CRS dataset -> D:\Study Hub\Wheat-Yield-Decision-Support\data\interim\crs_wheat_extracted_raw.csv (rows=388)
+2026-12-25 22:08:58,119 | INFO | === STEP 1B: Building Agronomically Calibrated Farm & Weather Panel ===
+2026-12-25 22:08:58,228 | INFO | Registered 257 persistent farms across 41 Punjab districts (Multan Division farms=72).
+2026-12-25 22:08:58,285 | INFO | Saved calibrated raw farm panel -> D:\Study Hub\Wheat-Yield-Decision-Support\data\processed\farm_panel_calibrated_raw.csv (rows=1976, unique farms=257, seasons=9)
+2026-12-25 22:08:59,362 | INFO | === STEP 2A: Cleaning, Unit Harmonization & Cross-Source Reconciliation ===
+2026-12-25 22:08:59,893 | INFO | Saved clean official CRS dataset -> D:\Study Hub\Wheat-Yield-Decision-Support\data\processed\punjab_wheat_official_2015_2024.csv (rows=350)
+2026-12-25 22:08:59,914 | INFO | Loaded raw farm panel: D:\Study Hub\Wheat-Yield-Decision-Support\data\processed\farm_panel_calibrated_raw.csv (rows=1976, cols=18)
+2026-12-25 22:08:59,982 | INFO | Saved clean master farm panel -> D:\Study Hub\Wheat-Yield-Decision-Support\data\processed\farm_panel_clean_master.csv (rows=1953, cols=32)
+2026-12-25 22:09:00,226 | INFO | Exported SPSS binary dataset -> D:\Study Hub\Wheat-Yield-Decision-Support\data\processed\farm_panel_spss.sav
+2026-12-25 22:09:00,228 | INFO | Saved Reconciliation Log -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\logs\reconciliation_log.csv (entries=19)
+2026-12-25 22:13:54,975 | INFO | === STEP 2B: Exploratory Data Analysis & Observational Design Audit ===
+2026-12-25 22:13:55,057 | INFO | Saved EDA summary statistics -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\tables\eda_summary_stats.csv (rows=27)
+2026-12-25 22:13:55,093 | INFO | Saved Experimental Design Audit -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\tables\experimental_design_audit.csv | ICC(district)=0.725, ICC(farm)=0.753, CRS alignment r=0.9940
+2026-12-25 22:13:55,486 | INFO | Saved Figure 1 -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\figures\01_yield_trends_multan_vs_punjab.png
+2026-12-25 22:13:55,855 | INFO | Saved Figure 2 -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\figures\02_district_variability_boxplot.png
+2026-12-25 22:13:56,653 | INFO | Saved Figure 3 -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\figures\03_nonlinear_fertiliser_sowing_eda.png
+2026-12-25 22:13:56,653 | INFO | Step 2B completed successfully.
+2026-12-25 22:39:51,044 | INFO | === STEP 3A: Fitting & Comparing OLS vs LMM vs GAM ===
+2026-12-25 22:39:51,868 | INFO | Completed GroupKFold CV fold 1/5
+2026-12-25 22:39:52,108 | INFO | Completed GroupKFold CV fold 2/5
+2026-12-25 22:39:52,378 | INFO | Completed GroupKFold CV fold 3/5
+2026-12-25 22:39:52,679 | INFO | Completed GroupKFold CV fold 4/5
+2026-12-25 22:39:53,029 | INFO | Completed GroupKFold CV fold 5/5
+2026-12-25 22:39:53,374 | INFO | Saved Model Comparison Table -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\tables\model_comparison_metrics.csv
+2026-12-25 22:39:53,465 | INFO | 
+                              model      aic      bic  cv5_grouped_rmse  cv5_multan_rmse  temporal_holdout_rmse
+     Model 0: Pooled OLS (Baseline) 29140.86 29202.21            425.14           334.38                 531.47
+Model 1: Linear Mixed-Effects (LMM) 28110.50 28177.43            359.08           357.79                 416.52
+    Model 2: Penalized B-Spline GAM 27384.98 27786.90            282.49           273.36                 368.37
+2026-12-25 22:39:53,465 | INFO | Step 3A completed successfully.
+2026-12-25 22:39:59,449 | INFO | === STEP 3B: Running Statistical Diagnostics & Generating Curves ===
+2026-12-25 22:39:59,563 | INFO | Saved Diagnostics Table -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\tables\diagnostics_vif_normality.csv (rows=14)
+2026-12-25 22:40:00,582 | INFO | Saved Figure 4 -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\figures\04_gam_partial_dependence_curves.png
+2026-12-25 22:40:01,752 | INFO | Saved Figure 5 -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\figures\05_model_diagnostics_4panel.png
+2026-12-25 22:40:02,184 | INFO | Saved Figure 6 -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\figures\06_random_effects_blups.png
+2026-12-25 22:40:02,184 | INFO | Step 3B completed successfully.
+2026-12-25 22:47:05,206 | INFO | === STEP 4: Multan 2024-25 Forecasts, 95% PI & Risk Advisory Rules ===
+2026-12-25 22:47:06,049 | INFO | Saved Multan 2024-25 Forecast & 95% PI Table -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\tables\multan_forecast_2024_25.csv (rows=12)
+2026-12-25 22:47:06,304 | INFO | Saved Fertiliser & Sowing Risk-Rule Matrix -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\tables\fertiliser_sowing_risk_rules.csv (rows=12)
+2026-12-25 22:47:07,162 | INFO | Saved Figure 7 -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\figures\07_multan_2024_25_forecast_intervals.png
+2026-12-25 22:47:07,183 | INFO | 
+--- 2024-25 Multan Baseline Forecast ---
+district  expected_yield_kg_ha  pi_95_lower_kg_ha  pi_95_upper_kg_ha  expected_mds_acre  prob_below_3200_pct
+  Multan                3790.6             3214.5             4383.5              38.35                  2.1
+ Lodhran                3935.8             3353.7             4512.5              39.82                  0.6
+Khanewal                3808.0             3222.2             4382.4              38.53                  2.2
+  Vehari                3809.4             3246.1             4375.1              38.54                  1.5
+2026-12-25 22:47:07,183 | INFO | Step 4 completed successfully.
+2026-12-25 22:47:08,654 | INFO | === STEP 5: Exporting Bilingual English + Urdu Advisory Briefs ===
+2026-12-25 22:47:08,711 | INFO | Saved Bilingual English + Urdu Advisory Brief (HTML) -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\reports\advisory_brief_en_ur.html
+2026-12-25 22:47:09,264 | INFO | Saved Executive PDF Advisory Brief -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\reports\advisory_brief_executive_en.pdf
+2026-12-25 22:47:09,264 | INFO | Step 5 completed successfully.
