@@ -86,7 +86,7 @@ def _build_bilingual_html(fc_df: pd.DataFrame, rules_df: pd.DataFrame, comp_df: 
     gam_row = comp_df[comp_df["model"].str.contains("GAM")].iloc[0]
     ols_row = comp_df[comp_df["model"].str.contains("OLS")].iloc[0]
 
-    fig7_b64 = _img_to_base64(FIGURES_DIR / "07_multan_2024_25_forecast_intervals.png")
+    fig7_b64 = _img_to_base64(FIGURES_DIR / "07_multan_2026_27_forecast_intervals.png")
     img_tag = (
         f'<img src="data:image/png;base64,{fig7_b64}" style="width:100%; max-height:250px; object-fit:contain; border:1px solid #e5e7eb; border-radius:6px;" />'
         if fig7_b64
@@ -97,7 +97,7 @@ def _build_bilingual_html(fc_df: pd.DataFrame, rules_df: pd.DataFrame, comp_df: 
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<title>Multan Division Wheat Advisory Brief (2024-25) — English &amp; Urdu</title>
+<title>Multan Division Wheat Advisory Brief (2026-27) — English &amp; Urdu</title>
 <style>
   @page {{ size: A4; margin: 12mm; }}
   body {{ font-family: 'Segoe UI', Arial, sans-serif; color: #1f2937; margin: 0; padding: 18px; background: #f9fafb; }}
@@ -129,7 +129,7 @@ def _build_bilingual_html(fc_df: pd.DataFrame, rules_df: pd.DataFrame, comp_df: 
 <!-- PAGE 1: ENGLISH BRIEF -->
 <div class="page">
   <div class="banner">
-    <h1>Rabi 2024–25 Wheat Yield Forecast &amp; Risk Advisory — Multan Division</h1>
+    <h1>Rabi 2026–27 Wheat Yield Forecast &amp; Risk Advisory — Multan Division</h1>
     <p>Evidence Base: Official CRS Punjab (9 Seasons, 2015–24) + Penalized B-Spline GAM Decision-Support Model</p>
   </div>
 
@@ -139,7 +139,7 @@ def _build_bilingual_html(fc_df: pd.DataFrame, rules_df: pd.DataFrame, comp_df: 
     <div class="kpi"><strong>{prim['prob_below_3200_pct']:.1f}% Downside Risk</strong>Prob. Yield &lt; 3,200 kg/ha<br/>(vs {late_low['prob_below_3200_pct']:.1f}% if sown after Dec 5)</div>
   </div>
 
-  <h2>1. District-Wise Rabi 2024–25 Yield Forecast (with 95% Prediction Intervals)</h2>
+  <h2>1. District-Wise Rabi 2026–27 Yield Forecast (with 95% Prediction Intervals)</h2>
   <table>
     <thead>
       <tr>
@@ -170,7 +170,7 @@ def _build_bilingual_html(fc_df: pd.DataFrame, rules_df: pd.DataFrame, comp_df: 
 <!-- PAGE 2: URDU BRIEF -->
 <div class="page ur-page">
   <div class="banner">
-    <h1>گندم پیداوار پیشگوئی اور کاشتکاری رہنمائی نامہ (ربیع 2024–25) — ملتان ڈویژن</h1>
+    <h1>گندم پیداوار پیشگوئی اور کاشتکاری رہنمائی نامہ (ربیع 2026–27) — ملتان ڈویژن</h1>
     <p>برائے محکمہ زراعت توسیع (ملتان، لودھراں، خانیوال، وہاڑی) — مستند 9 سالہ پنجاب کراپ رپورٹنگ ڈیٹا پر مبنی</p>
   </div>
 
@@ -180,7 +180,7 @@ def _build_bilingual_html(fc_df: pd.DataFrame, rules_df: pd.DataFrame, comp_df: 
     <div class="kpi"><strong>صرف {prim['prob_below_3200_pct']:.1f}% نقصان کا خدشہ</strong>پیداوار 32 من سے کم رہنے کا امکان<br/>(لیٹ بوائی پر یہی خطرہ {late_low['prob_below_3200_pct']:.1f}% ہو جاتا ہے)</div>
   </div>
 
-  <h2>1۔ ضلع وار متوقع پیداوار برائے ربیع 2024–25 (95% یقینی دائرے کے ساتھ)</h2>
+  <h2>1۔ ضلع وار متوقع پیداوار برائے ربیع 2026–27 (95% یقینی دائرے کے ساتھ)</h2>
   <table>
     <thead>
       <tr>
@@ -247,7 +247,7 @@ def _build_executive_pdf(fc_df: pd.DataFrame, rules_df: pd.DataFrame, comp_df: p
     ols_row = comp_df[comp_df["model"].str.contains("OLS")].iloc[0]
 
     story = [
-        Paragraph("Multan Division Wheat Yield Forecast &amp; Risk Advisory Brief (Rabi 2024-25)", title_st),
+        Paragraph("Multan Division Wheat Yield Forecast &amp; Risk Advisory Brief (Rabi 2026-27)", title_st),
         Paragraph(
             "<b>Prepared for:</b> Agriculture Extension Officers (Multan, Lodhran, Khanewal, Vehari) | "
             "<b>Data:</b> Official CRS Punjab (2015-16 to 2023-24) + Calibrated Farm Panel | "
@@ -256,7 +256,7 @@ def _build_executive_pdf(fc_df: pd.DataFrame, rules_df: pd.DataFrame, comp_df: p
             body_st,
         ),
         Spacer(1, 4),
-        Paragraph("1. District-Wise 2024-25 Forecast &amp; 95% Prediction Intervals", h2_st),
+        Paragraph("1. District-Wise 2026-27 Forecast &amp; 95% Prediction Intervals", h2_st),
     ]
 
     t_data = [["District", "Baseline (kg/ha)", "Baseline (mds/ac)", "95% PI (kg/ha)", "Heatwave (+2.5C)", "Risk <3,200 (Norm/Heat)"]]
@@ -291,7 +291,7 @@ def _build_executive_pdf(fc_df: pd.DataFrame, rules_df: pd.DataFrame, comp_df: p
     story.append(tbl)
     story.append(Spacer(1, 8))
 
-    fig7 = FIGURES_DIR / "07_multan_2024_25_forecast_intervals.png"
+    fig7 = FIGURES_DIR / "07_multan_2026_27_forecast_intervals.png"
     if fig7.exists():
         story.append(Image(str(fig7), width=17.8 * cm, height=7.1 * cm))
         story.append(Spacer(1, 6))
@@ -342,7 +342,7 @@ def _build_executive_pdf(fc_df: pd.DataFrame, rules_df: pd.DataFrame, comp_df: p
 def run_export_advisory() -> tuple[Path, Path]:
     """Generate both Bilingual English+Urdu HTML Brief and ReportLab Executive PDF."""
     logger.info("=== STEP 5: Exporting Bilingual English + Urdu Advisory Briefs ===")
-    fc_df = pd.read_csv(TABLES_DIR / "multan_forecast_2024_25.csv")
+    fc_df = pd.read_csv(TABLES_DIR / "multan_forecast_2026_27.csv")
     rules_df = pd.read_csv(TABLES_DIR / "fertiliser_sowing_risk_rules.csv")
     comp_df = pd.read_csv(TABLES_DIR / "model_comparison_metrics.csv")
 

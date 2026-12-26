@@ -66,3 +66,19 @@ Khanewal                3808.0             3222.2             4382.4            
 2026-12-25 22:47:08,711 | INFO | Saved Bilingual English + Urdu Advisory Brief (HTML) -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\reports\advisory_brief_en_ur.html
 2026-12-25 22:47:09,264 | INFO | Saved Executive PDF Advisory Brief -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\reports\advisory_brief_executive_en.pdf
 2026-12-25 22:47:09,264 | INFO | Step 5 completed successfully.
+2026-12-26 11:08:14,750 | INFO | === STEP 4: Multan 2026-27 Forecasts, 95% PI & Risk Advisory Rules ===
+2026-12-26 11:08:15,711 | INFO | Saved Multan 2026-27 Forecast & 95% PI Table -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\tables\multan_forecast_2026_27.csv (rows=12)
+2026-12-26 11:08:16,157 | INFO | Saved Fertiliser & Sowing Risk-Rule Matrix -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\tables\fertiliser_sowing_risk_rules.csv (rows=12)
+2026-12-26 11:08:17,367 | INFO | Saved Figure 7 -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\figures\07_multan_2026_27_forecast_intervals.png
+2026-12-26 11:08:17,411 | INFO | 
+--- 2026-27 Multan Baseline Forecast ---
+district  expected_yield_kg_ha  pi_95_lower_kg_ha  pi_95_upper_kg_ha  expected_mds_acre  prob_below_3200_pct
+  Multan                3841.5             3243.6             4450.4              38.87                  1.6
+ Lodhran                3986.2             3384.3             4581.6              40.33                  0.5
+Khanewal                3858.5             3251.1             4451.9              39.04                  1.6
+  Vehari                3859.5             3278.4             4445.8              39.05                  1.3
+2026-12-26 11:08:17,411 | INFO | Step 4 completed successfully.
+2026-12-26 11:08:19,414 | INFO | === STEP 5: Exporting Bilingual English + Urdu Advisory Briefs ===
+2026-12-26 11:08:19,500 | INFO | Saved Bilingual English + Urdu Advisory Brief (HTML) -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\reports\advisory_brief_en_ur.html
+2026-12-26 11:08:20,193 | INFO | Saved Executive PDF Advisory Brief -> D:\Study Hub\Wheat-Yield-Decision-Support\outputs\reports\advisory_brief_executive_en.pdf
+2026-12-26 11:08:20,193 | INFO | Step 5 completed successfully.

@@ -34,7 +34,7 @@ Evaluated via **AIC/BIC**, **5-Fold Farm-Grouped Cross-Validation** (zero farm-l
 
 ---
 
-## 3. Multan Division Rabi 2024–25 Forecasts (Baseline Spring)
+## 3. Multan Division Rabi 2026–27 Forecasts (Baseline Spring)
 
 | District | Expected Yield (kg/ha) | Expected Yield (40-kg mds/ac) | 95% Prediction Interval (kg/ha) | Downside Risk (<3,200 kg/ha) |
 | :--- | :---: | :---: | :---: | :---: |

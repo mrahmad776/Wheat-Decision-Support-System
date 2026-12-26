@@ -72,7 +72,7 @@ def test_reconciliation_log_and_models_exist() -> None:
 
 
 def test_forecasts_figures_and_reports_exist() -> None:
-    fc_df = pd.read_csv(TABLES_DIR / "multan_forecast_2024_25.csv")
+    fc_df = pd.read_csv(TABLES_DIR / "multan_forecast_2026_27.csv")
     assert len(fc_df) == 12
     assert (fc_df["pi_95_lower_kg_ha"] < fc_df["expected_yield_kg_ha"]).all()
     assert (fc_df["expected_yield_kg_ha"] < fc_df["pi_95_upper_kg_ha"]).all()
@@ -87,7 +87,7 @@ def test_forecasts_figures_and_reports_exist() -> None:
         "04_gam_partial_dependence_curves.png",
         "05_model_diagnostics_4panel.png",
         "06_random_effects_blups.png",
-        "07_multan_2024_25_forecast_intervals.png",
+        "07_multan_2026_27_forecast_intervals.png",
     ]
     for fn in expected_figs:
         assert (FIGURES_DIR / fn).exists(), f"Missing figure: {fn}"

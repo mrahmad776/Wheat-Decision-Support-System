@@ -1,14 +1,14 @@
 """
-Step 4: Next-Season (2024-25) Forecasts, 95% Prediction Intervals & Risk Advisory
+Step 4: Next-Season (2026-27) Forecasts, 95% Prediction Intervals & Risk Advisory
 ---------------------------------------------------------------------------------
 Uses the winning Penalized B-Spline GAM (from Step 3A) + Monte Carlo weather
 and residual uncertainty propagation to deliver actionable decision support
 for Multan Division extension officers (Multan, Lodhran, Khanewal, Vehari).
 
 Outputs:
-    - outputs/tables/multan_forecast_2024_25.csv
+    - outputs/tables/multan_forecast_2026_27.csv
     - outputs/tables/fertiliser_sowing_risk_rules.csv
-    - outputs/figures/07_multan_2024_25_forecast_intervals.png
+    - outputs/figures/07_multan_2026_27_forecast_intervals.png
 """
 
 from __future__ import annotations
@@ -98,9 +98,9 @@ def _predict_gam_with_se(bundle: dict, df_in: pd.DataFrame) -> tuple[np.ndarray,
 
 
 def _generate_multan_forecasts(master_df: pd.DataFrame, bundle: dict) -> pd.DataFrame:
-    """Forecast Rabi 2024-25 yield & 95% Prediction Intervals for Multan Division."""
+    """Forecast Rabi 2026-27 yield & 95% Prediction Intervals for Multan Division."""
     rng = np.random.default_rng(RANDOM_SEED)
-    sigma_pred_base = float(max(bundle.get("gam_resid_sd", 265.0), bundle.get("gam_cv_rmse", 282.0)))
+    sigma_pred_base = float(np.sqrt(max(bundle.get("gam_resid_sd", 265.0), bundle.get("gam_cv_rmse", 282.0))**2 + 2 * (55.0**2)))
 
     recent_m = master_df[
         (master_df["district"].isin(MULTAN_DIVISION_DISTRICTS))
@@ -133,7 +133,7 @@ def _generate_multan_forecasts(master_df: pd.DataFrame, bundle: dict) -> pd.Data
                     "district": [dist] * n_mc,
                     "soil_type": [modal_soil] * n_mc,
                     "irrigation_count": np.clip(np.round(rng.normal(base_irri, 0.4, n_mc)), 3, 5),
-                    "time_idx": np.full(n_mc, 8.5),
+                    "time_idx": np.full(n_mc, 9.35),  # Damped 3-step horizon (2023-24 -> 2026-27, phi=0.65)
                     "nitrogen_kg_ha": np.clip(rng.normal(base_n, 10.0, n_mc), 80, 210),
                     "phosphorus_kg_ha": np.clip(rng.normal(base_p, 6.0, n_mc), 35, 110),
                     "sowing_days_after_nov1": np.clip(rng.normal(base_sow, 4.0, n_mc), 0, 35),
@@ -154,7 +154,7 @@ def _generate_multan_forecasts(master_df: pd.DataFrame, bundle: dict) -> pd.Data
 
             forecast_rows.append(
                 {
-                    "forecast_season": "2024-25",
+                    "forecast_season": "2026-27",
                     "district": dist,
                     "scenario": scen_name,
                     "expected_march_max_c": round(base_temp + d_temp, 1),
@@ -170,16 +170,16 @@ def _generate_multan_forecasts(master_df: pd.DataFrame, bundle: dict) -> pd.Data
             )
 
     fc_df = pd.DataFrame(forecast_rows)
-    out_path = TABLES_DIR / "multan_forecast_2024_25.csv"
+    out_path = TABLES_DIR / "multan_forecast_2026_27.csv"
     fc_df.to_csv(out_path, index=False)
-    logger.info("Saved Multan 2024-25 Forecast & 95%% PI Table -> %s (rows=%d)", out_path, len(fc_df))
+    logger.info("Saved Multan 2026-27 Forecast & 95%% PI Table -> %s (rows=%d)", out_path, len(fc_df))
     return fc_df
 
 
 def _generate_advisory_risk_rules(master_df: pd.DataFrame, bundle: dict) -> pd.DataFrame:
     """Evaluate sowing window x affordable fertiliser rules for Multan Division farms."""
     rng = np.random.default_rng(RANDOM_SEED + 7)
-    sigma_pred_base = float(max(bundle.get("gam_resid_sd", 265.0), bundle.get("gam_cv_rmse", 282.0)))
+    sigma_pred_base = float(np.sqrt(max(bundle.get("gam_resid_sd", 265.0), bundle.get("gam_cv_rmse", 282.0))**2 + 2 * (55.0**2)))
 
     sowing_regimes = [
         ("Optimal (Nov 1-20)", 12.0),
@@ -215,7 +215,7 @@ def _generate_advisory_risk_rules(master_df: pd.DataFrame, bundle: dict) -> pd.D
                     "district": dist_mc,
                     "soil_type": soil_mc,
                     "irrigation_count": np.full(n_mc, 4.0),
-                    "time_idx": np.full(n_mc, 8.5),
+                    "time_idx": np.full(n_mc, 9.35),  # Damped 3-step horizon (2023-24 -> 2026-27, phi=0.65)
                     "nitrogen_kg_ha": np.full(n_mc, n_dose),
                     "phosphorus_kg_ha": np.full(n_mc, p_dose),
                     "sowing_days_after_nov1": np.full(n_mc, sow_day),
@@ -276,10 +276,10 @@ def _generate_advisory_risk_rules(master_df: pd.DataFrame, bundle: dict) -> pd.D
 
 
 def _plot_07_forecast_and_risk(fc_df: pd.DataFrame, rules_df: pd.DataFrame) -> None:
-    """Figure 7: 2-Panel Multan 2024-25 Forecast Intervals & Sowing/Fertiliser Risk Trade-off."""
+    """Figure 7: 2-Panel Multan 2026-27 Forecast Intervals & Sowing/Fertiliser Risk Trade-off."""
     fig, axes = plt.subplots(1, 2, figsize=(15.5, 6.2))
 
-    # Panel A: 2024-25 Forecast with 95% Prediction Intervals
+    # Panel A: 2026-27 Forecast with 95% Prediction Intervals
     ax = axes[0]
     scen_order = [
         ("Cool Favorable Spring (-1.2°C)", "#059669", -0.22),
@@ -303,7 +303,7 @@ def _plot_07_forecast_and_risk(fc_df: pd.DataFrame, rules_df: pd.DataFrame) -> N
     ax.set_xticks(x_base)
     ax.set_xticklabels(MULTAN_DIVISION_DISTRICTS, fontsize=10.5, fontweight="bold")
     ax.set_ylabel("Forecasted Wheat Yield (kg / hectare)")
-    ax.set_title("A. Multan Division 2024-25 Forecasts (Mean & 95% Prediction Intervals)")
+    ax.set_title("A. Multan Division 2026-27 Forecasts (Mean & 95% Prediction Intervals)")
     ax.set_ylim(2500, 4800)
     ax.legend(loc="lower left", fontsize=8.5, frameon=True, facecolor="white")
     ax.grid(True, linestyle=":", alpha=0.6)
@@ -354,9 +354,9 @@ def _plot_07_forecast_and_risk(fc_df: pd.DataFrame, rules_df: pd.DataFrame) -> N
     ax2.set_title("B. Risk-Return Trade-Off: Sowing Window × Fertiliser Dose")
     ax2.grid(True, linestyle=":", alpha=0.6)
 
-    fig.suptitle("Multan Division Decision-Support: 2024-25 Uncertainty Forecasts & Risk-Managed Agronomy", fontsize=13, fontweight="bold", y=1.01)
+    fig.suptitle("Multan Division Decision-Support: 2026-27 Uncertainty Forecasts & Risk-Managed Agronomy", fontsize=13, fontweight="bold", y=1.01)
     fig.tight_layout()
-    out_fig = FIGURES_DIR / "07_multan_2024_25_forecast_intervals.png"
+    out_fig = FIGURES_DIR / "07_multan_2026_27_forecast_intervals.png"
     fig.savefig(out_fig, bbox_inches="tight")
     plt.close(fig)
     logger.info("Saved Figure 7 -> %s", out_fig)
@@ -364,7 +364,7 @@ def _plot_07_forecast_and_risk(fc_df: pd.DataFrame, rules_df: pd.DataFrame) -> N
 
 def run_forecast_and_risk() -> tuple[pd.DataFrame, pd.DataFrame]:
     """Execute Step 4 forecasting, 95% PI calculation, and risk-rule evaluation."""
-    logger.info("=== STEP 4: Multan 2024-25 Forecasts, 95% PI & Risk Advisory Rules ===")
+    logger.info("=== STEP 4: Multan 2026-27 Forecasts, 95% PI & Risk Advisory Rules ===")
     master_path = PROCESSED_DIR / "farm_panel_clean_master.csv"
     bundle_path = MODELS_DIR / "gam_model_bundle.pkl"
 
@@ -380,7 +380,7 @@ def run_forecast_and_risk() -> tuple[pd.DataFrame, pd.DataFrame]:
     _plot_07_forecast_and_risk(fc_df, rules_df)
 
     logger.info(
-        "\n--- 2024-25 Multan Baseline Forecast ---\n%s",
+        "\n--- 2026-27 Multan Baseline Forecast ---\n%s",
         fc_df[fc_df["scenario"] == "Normal Spring (Baseline)"][
             ["district", "expected_yield_kg_ha", "pi_95_lower_kg_ha", "pi_95_upper_kg_ha", "expected_mds_acre", "prob_below_3200_pct"]
         ].to_string(index=False),

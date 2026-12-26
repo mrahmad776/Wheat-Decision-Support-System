@@ -330,7 +330,8 @@ h1, h2, h3, .editorial-title {
     height: 2px !important;
 }
 
-.stTabs [data-baseweb="tab"] {
+.stTabs [data-baseweb="tab"], .stTabs [data-baseweb="tab"]:focus, .stTabs [data-baseweb="tab"]:focus-visible {
+    box-shadow: none !important;
     font-family: 'IBM Plex Mono', monospace !important;
     font-size: 11.5px !important;
     text-transform: uppercase;
@@ -615,7 +616,7 @@ def load_artifacts() -> dict[str, pd.DataFrame]:
         "master": pd.read_csv(PROCESSED_DIR / "farm_panel_clean_master.csv"),
         "comp": pd.read_csv(TABLES_DIR / "model_comparison_metrics.csv"),
         "diag": pd.read_csv(TABLES_DIR / "diagnostics_vif_normality.csv"),
-        "forecast": pd.read_csv(TABLES_DIR / "multan_forecast_2024_25.csv"),
+        "forecast": pd.read_csv(TABLES_DIR / "multan_forecast_2026_27.csv"),
         "rules": pd.read_csv(TABLES_DIR / "fertiliser_sowing_risk_rules.csv"),
         "audit": pd.read_csv(TABLES_DIR / "experimental_design_audit.csv"),
         "log": pd.read_csv(LOGS_DIR / "reconciliation_log.csv"),
@@ -640,7 +641,7 @@ def simulate_field_prediction(
     lin_cols = gam_bundle["lin_columns"]
     smooth_cols = bundle["smooth_cols"]
     bounds = gam_bundle["smooth_bounds"]
-    sigma_pred = float(max(bundle.get("gam_resid_sd", 265.0), bundle.get("gam_cv_rmse", 282.0)))
+    sigma_pred = float(np.sqrt(max(bundle.get("gam_resid_sd", 265.0), bundle.get("gam_cv_rmse", 282.0))**2 + 2 * (55.0**2)))
 
     row = pd.DataFrame(
         [
@@ -648,7 +649,7 @@ def simulate_field_prediction(
                 "district": district,
                 "soil_type": soil_type,
                 "irrigation_count": float(irrigations),
-                "time_idx": 8.5,
+                "time_idx": 9.35,
                 "nitrogen_kg_ha": float(nitrogen),
                 "phosphorus_kg_ha": float(phosphorus),
                 "sowing_days_after_nov1": float(sowing_offset),
@@ -761,7 +762,7 @@ def main() -> None:
             step=1,
             help="Optimal window for irrigated South Punjab is Nov 1 to Nov 20 (offsets 0 to 20).",
         )
-        sow_cal = (date(2024, 11, 1) + timedelta(days=sow_offset)).strftime("%d %b %Y")
+        sow_cal = (date(2026, 11, 1) + timedelta(days=sow_offset)).strftime("%d %b %Y")
         st.caption(f"Sowing date: {sow_cal}")
 
         nitrogen = st.slider("Nitrogen Applied (kg/ha)", 40, 220, 135, 5)
@@ -791,7 +792,7 @@ def main() -> None:
     tab_sim, tab_fc, tab_models, tab_audit = st.tabs(
         [
             "Risk Simulator",
-            "2024-25 Forecasts",
+            "2026-27 Forecasts",
             "Model Benchmarks",
             "Audit & Briefs",
         ]
@@ -932,10 +933,10 @@ def main() -> None:
             )
 
     # =========================================================================
-    # TAB 2: 2024-25 MULTAN FORECASTS & RISK MATRIX
+    # TAB 2: 2026-27 MULTAN FORECASTS & RISK MATRIX
     # =========================================================================
     with tab_fc:
-        st.markdown('<div class="panel-heading">District-Wise 2024-25 Yield Forecasts &amp; 95% Prediction Intervals</div>', unsafe_allow_html=True)
+        st.markdown('<div class="panel-heading">District-Wise 2026-27 Yield Forecasts &amp; 95% Prediction Intervals</div>', unsafe_allow_html=True)
         scen_choice = st.selectbox(
             "Filter Weather Scenario",
             ["All Scenarios"] + sorted(data["forecast"]["scenario"].unique().tolist()),
@@ -943,9 +944,9 @@ def main() -> None:
         fc_view = data["forecast"] if scen_choice == "All Scenarios" else data["forecast"][data["forecast"]["scenario"] == scen_choice]
         st.dataframe(fc_view, use_container_width=True, hide_index=True)
 
-        fig7 = FIGURES_DIR / "07_multan_2024_25_forecast_intervals.png"
+        fig7 = FIGURES_DIR / "07_multan_2026_27_forecast_intervals.png"
         if fig7.exists():
-            st.image(str(fig7), caption="Figure 7: Multan Division 2024-25 Forecast Intervals and Sowing x Fertiliser Risk-Return Frontier.", use_container_width=True)
+            st.image(str(fig7), caption="Figure 7: Multan Division 2026-27 Forecast Intervals and Sowing x Fertiliser Risk-Return Frontier.", use_container_width=True)
 
         st.markdown('<div class="panel-heading">Sowing Window x Fertiliser Strategy Risk-Rule Matrix</div>', unsafe_allow_html=True)
         st.dataframe(data["rules"], use_container_width=True, hide_index=True)
