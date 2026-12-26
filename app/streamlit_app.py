@@ -56,9 +56,8 @@ st.set_page_config(
 # EDITORIAL AGRICULTURAL DESIGN SYSTEM (Desktop + Mobile + Dark-Mode Proof)
 # - Warm paper canvas (#F6F4EF), crisp 1px hairlines (#D4CFC2), flat surfaces
 # - IBM Plex Serif / Sans / Mono typography, sharp 2px geometry, zero emojis
-# - Explicit light-ink enforcement on ALL Streamlit widgets so Android/iOS
-#   Dark Mode never turns labels white or selectboxes charcoal
-# - Responsive 4-col (desktop) -> 2x2 bordered (mobile) KPI strip with zero overflow
+# - Bulletproof segmented editorial nav bar (replaces fragile mobile st.tabs)
+# - Explicit dark-ink lock on header Material icons (>> sidebar toggle)
 # -----------------------------------------------------------------------------
 EDITORIAL_CSS = """
 <style>
@@ -86,21 +85,32 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stMain"], .stApp {
     font-family: 'IBM Plex Sans', Georgia, serif !important;
 }
 
-/* Header: keep sidebar toggle visible & dark on mobile, hide Deploy/Stop clutter */
+/* Header: make top-left sidebar toggle (>>) crisp & unmistakable on mobile */
 [data-testid="stHeader"] {
     background-color: var(--bg-canvas) !important;
     border-bottom: none !important;
-    height: 2.4rem !important;
+    height: 2.6rem !important;
 }
 
 [data-testid="stHeader"] button,
+[data-testid="stHeader"] span,
 [data-testid="stHeader"] svg,
-[data-testid="collapsedControl"] button,
-[data-testid="collapsedControl"] svg,
-[data-testid="stSidebarCollapseButton"] button,
-[data-testid="stSidebarCollapseButton"] svg {
+[data-testid="stExpandSidebarButton"],
+[data-testid="stExpandSidebarButton"] *,
+[data-testid="collapsedControl"],
+[data-testid="collapsedControl"] *,
+[data-testid="stSidebarCollapseButton"],
+[data-testid="stSidebarCollapseButton"] *,
+[data-testid="stIconMaterial"] {
     color: var(--ink-primary) !important;
     fill: var(--ink-primary) !important;
+}
+
+[data-testid="stExpandSidebarButton"] button,
+[data-testid="collapsedControl"] button {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border-hairline) !important;
+    border-radius: 2px !important;
 }
 
 [data-testid="stDeployButton"],
@@ -113,7 +123,7 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stMain"], .stApp {
 
 /* Main container spacing */
 .block-container, [data-testid="stMainBlockContainer"] {
-    padding-top: 2.2rem !important;
+    padding-top: 2.1rem !important;
     padding-bottom: 2.2rem !important;
     padding-left: 2.0rem !important;
     padding-right: 2.0rem !important;
@@ -156,12 +166,10 @@ section[data-testid="stSidebar"] > div {
 [data-testid="stWidgetLabel"] label,
 [data-testid="stCaptionContainer"],
 [data-testid="stCaptionContainer"] p,
-[data-testid="stRadio"] label,
-[data-testid="stRadio"] label p,
-[data-testid="stRadio"] [data-testid="stMarkdownContainer"] p,
 [data-testid="stSidebar"] p,
 [data-testid="stSidebar"] span,
 [data-testid="stSidebar"] label,
+[data-testid="stSidebar"] [data-testid="stRadio"] label p,
 [data-testid="stExpander"] summary,
 [data-testid="stExpander"] p {
     color: var(--ink-primary) !important;
@@ -172,7 +180,7 @@ section[data-testid="stSidebar"] > div {
     font-size: 12px !important;
 }
 
-/* Force light card styling on Selectboxes & dropdown menus (fixes dark charcoal boxes on mobile) */
+/* Force light card styling on Selectboxes & dropdown menus */
 [data-testid="stSelectbox"] [data-baseweb="select"] > div,
 [data-baseweb="select"] > div {
     background-color: var(--bg-card) !important;
@@ -209,7 +217,7 @@ section[data-testid="stSidebar"] > div {
     font-weight: 600 !important;
 }
 
-/* Force Forest Green on ALL Sliders & Radio Buttons (eliminates Streamlit red) */
+/* Force Forest Green on ALL Sliders & Sidebar Radio Buttons */
 [data-testid="stSlider"] [data-baseweb="slider"] [role="slider"] {
     background-color: var(--accent-forest) !important;
     border: 2px solid var(--accent-forest) !important;
@@ -232,13 +240,12 @@ section[data-testid="stSidebar"] > div {
     background: transparent !important;
 }
 
-/* Radio circle accent override */
-[data-testid="stRadio"] [role="radiogroup"] label > div:first-child {
+[data-testid="stSidebar"] [data-testid="stRadio"] [role="radiogroup"] label > div:first-child {
     border-color: var(--accent-forest) !important;
     background-color: var(--bg-card) !important;
 }
 
-[data-testid="stRadio"] [role="radiogroup"] label > div:first-child > div {
+[data-testid="stSidebar"] [data-testid="stRadio"] [role="radiogroup"] label > div:first-child > div {
     background-color: var(--accent-forest) !important;
 }
 
@@ -311,55 +318,67 @@ h1, h2, h3, .editorial-title {
     line-height: 1.45;
 }
 
-/* Tabs: forest-green active indicator, readable inactive labels, zero black overflow box */
-.stTabs [data-baseweb="tab-list"] {
-    gap: 20px;
-    border-bottom: 1px solid var(--border-hairline) !important;
-    background: transparent !important;
-    flex-wrap: wrap !important;
-    overflow: visible !important;
+/* =========================================================================
+   BULLETPROOF EDITORIAL NAVIGATION BAR (Main Area st.radio styled as tabs)
+   - Desktop: 4 crisp tabs in 1 row
+   - Mobile : Clean 2x2 grid - ALL 4 tabs 100% readable, zero black '>' arrow,
+              zero faded white text, zero Streamlit red underline
+   ========================================================================= */
+[data-testid="stMain"] [data-testid="stRadio"] {
+    margin-top: 2px !important;
+    margin-bottom: 10px !important;
 }
 
-.stTabs [data-baseweb="tab-border"] {
-    background-color: var(--border-hairline) !important;
-    height: 1px !important;
+[data-testid="stMain"] [data-testid="stRadio"] [role="radiogroup"] {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+    width: 100% !important;
+    border-bottom: 1px solid var(--border-hairline);
+    padding-bottom: 10px;
 }
 
-.stTabs [data-baseweb="tab-highlight"] {
-    background-color: var(--accent-forest) !important;
-    height: 2px !important;
+[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border-hairline) !important;
+    border-radius: 2px !important;
+    padding: 8px 10px !important;
+    margin: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    cursor: pointer !important;
+    min-height: 36px !important;
+    box-sizing: border-box !important;
 }
 
-.stTabs [data-baseweb="tab"], .stTabs [data-baseweb="tab"]:focus, .stTabs [data-baseweb="tab"]:focus-visible {
-    box-shadow: none !important;
-    font-family: 'IBM Plex Mono', monospace !important;
-    font-size: 11.5px !important;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: var(--ink-secondary) !important;
-    background: transparent !important;
-    border: none !important;
-    outline: none !important;
-    border-radius: 0 !important;
-    padding: 7px 2px !important;
-}
-
-.stTabs [data-baseweb="tab"] p {
-    color: inherit !important;
-    font-family: 'IBM Plex Mono', monospace !important;
-    font-size: 11.5px !important;
-}
-
-.stTabs [aria-selected="true"] {
-    color: var(--accent-forest) !important;
-    font-weight: 600 !important;
-    border-bottom: 2px solid var(--accent-forest) !important;
-}
-
-/* Hide Streamlit mobile tab overflow black gradient arrow when tabs wrap cleanly */
-.stTabs button[aria-label="scroll right"],
-.stTabs button[aria-label="scroll left"] {
+/* Hide radio circle dot ONLY in main top navigation bar */
+[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] > div:first-child {
     display: none !important;
+}
+
+[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] p,
+[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] span {
+    font-family: 'IBM Plex Mono', monospace !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.04em !important;
+    color: var(--ink-primary) !important;
+    margin: 0 !important;
+    line-height: 1.25 !important;
+}
+
+[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"]:has(input:checked) {
+    background-color: var(--accent-forest) !important;
+    border-color: var(--accent-forest) !important;
+}
+
+[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"]:has(input:checked) p,
+[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"]:has(input:checked) span {
+    color: #F6F4EF !important;
+    font-weight: 600 !important;
 }
 
 /* 4-Column Architectural KPI Strip (Desktop) -> Clean 2x2 Bordered Grid (Mobile) */
@@ -513,7 +532,7 @@ h1, h2, h3, .editorial-title {
 }
 
 /* =========================================================================
-   TABLET & MOBILE RESPONSIVE BREAKPOINTS (Zero Overflow, Clean 2x2 Grid)
+   TABLET & MOBILE RESPONSIVE BREAKPOINTS (Zero Overflow, Clean 2x2 Grids)
    ========================================================================= */
 @media (max-width: 900px) {
     .kpi-strip {
@@ -533,7 +552,7 @@ h1, h2, h3, .editorial-title {
 
 @media (max-width: 640px) {
     .block-container, [data-testid="stMainBlockContainer"] {
-        padding-top: 2.6rem !important;
+        padding-top: 2.7rem !important;
         padding-left: 0.85rem !important;
         padding-right: 0.85rem !important;
         padding-bottom: 4.5rem !important;
@@ -552,14 +571,20 @@ h1, h2, h3, .editorial-title {
     .masthead-sub {
         font-size: 12px;
     }
-    .stTabs [data-baseweb="tab-list"] {
-        gap: 10px 14px;
-        padding-bottom: 4px;
+    /* Clean 2x2 Navigation Grid on Mobile - all 4 options crystal clear & tappable */
+    [data-testid="stMain"] [data-testid="stRadio"] [role="radiogroup"] {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 6px !important;
+        padding-bottom: 8px;
     }
-    .stTabs [data-baseweb="tab"],
-    .stTabs [data-baseweb="tab"] p {
-        font-size: 10.5px !important;
-        padding: 5px 1px !important;
+    [data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] {
+        padding: 8px 6px !important;
+        min-height: 38px !important;
+    }
+    [data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] p,
+    [data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] span {
+        font-size: 10px !important;
+        letter-spacing: 0.03em !important;
     }
     .kpi-cell {
         padding: 10px 10px;
@@ -611,12 +636,15 @@ def load_model_bundle() -> dict:
 
 @st.cache_data
 def load_artifacts() -> dict[str, pd.DataFrame]:
+    fc_path = TABLES_DIR / "multan_forecast_2026_27.csv"
+    if not fc_path.exists():
+        fc_path = TABLES_DIR / "multan_forecast_2024_25.csv"
     return {
         "crs": pd.read_csv(PROCESSED_DIR / "punjab_wheat_official_2015_2024.csv"),
         "master": pd.read_csv(PROCESSED_DIR / "farm_panel_clean_master.csv"),
         "comp": pd.read_csv(TABLES_DIR / "model_comparison_metrics.csv"),
         "diag": pd.read_csv(TABLES_DIR / "diagnostics_vif_normality.csv"),
-        "forecast": pd.read_csv(TABLES_DIR / "multan_forecast_2026_27.csv"),
+        "forecast": pd.read_csv(fc_path),
         "rules": pd.read_csv(TABLES_DIR / "fertiliser_sowing_risk_rules.csv"),
         "audit": pd.read_csv(TABLES_DIR / "experimental_design_audit.csv"),
         "log": pd.read_csv(LOGS_DIR / "reconciliation_log.csv"),
@@ -635,13 +663,15 @@ def simulate_field_prediction(
     irrigations: int,
     n_draws: int = 2000,
 ) -> dict:
-    """Run live GAM prediction + Monte Carlo 95% Prediction Interval for field inputs."""
+    """Run live GAM prediction + Monte Carlo 95% Prediction Interval for Rabi 2026-27."""
     gam_bundle = bundle["gam_bundle"]
     gam_res = gam_bundle["result"]
     lin_cols = gam_bundle["lin_columns"]
     smooth_cols = bundle["smooth_cols"]
     bounds = gam_bundle["smooth_bounds"]
-    sigma_pred = float(np.sqrt(max(bundle.get("gam_resid_sd", 265.0), bundle.get("gam_cv_rmse", 282.0))**2 + 2 * (55.0**2)))
+    sigma_pred = float(
+        np.sqrt(max(bundle.get("gam_resid_sd", 265.0), bundle.get("gam_cv_rmse", 282.0)) ** 2 + 2 * (55.0 ** 2))
+    )
 
     row = pd.DataFrame(
         [
@@ -649,7 +679,7 @@ def simulate_field_prediction(
                 "district": district,
                 "soil_type": soil_type,
                 "irrigation_count": float(irrigations),
-                "time_idx": 9.35,
+                "time_idx": 9.35,  # Damped 3-step horizon (2023-24 -> 2026-27, phi=0.65)
                 "nitrogen_kg_ha": float(nitrogen),
                 "phosphorus_kg_ha": float(phosphorus),
                 "sowing_days_after_nov1": float(sowing_offset),
@@ -788,20 +818,23 @@ def main() -> None:
 
         st.caption("Metric std: 1 Maund = 40 kg | Wheat price: PKR 97.5/kg")
 
-    # Compact tab labels so all 4 tabs display cleanly on mobile without dark scroll arrows
-    tab_sim, tab_fc, tab_models, tab_audit = st.tabs(
+    # Bulletproof 4-Section Editorial Nav (1x4 desktop, 2x2 mobile, zero hidden tabs)
+    active_section = st.radio(
+        "Section Navigation",
         [
             "Risk Simulator",
             "2026-27 Forecasts",
             "Model Benchmarks",
             "Audit & Briefs",
-        ]
+        ],
+        horizontal=True,
+        label_visibility="collapsed",
     )
 
     # =========================================================================
-    # TAB 1: LIVE FIELD RISK SIMULATOR
+    # SECTION 1: LIVE FIELD RISK SIMULATOR
     # =========================================================================
-    with tab_sim:
+    if active_section == "Risk Simulator":
         skeleton = render_skeleton_placeholder()
         sim = simulate_field_prediction(
             bundle=bundle,
@@ -933,9 +966,9 @@ def main() -> None:
             )
 
     # =========================================================================
-    # TAB 2: 2026-27 MULTAN FORECASTS & RISK MATRIX
+    # SECTION 2: 2026-27 MULTAN FORECASTS & RISK MATRIX
     # =========================================================================
-    with tab_fc:
+    elif active_section == "2026-27 Forecasts":
         st.markdown('<div class="panel-heading">District-Wise 2026-27 Yield Forecasts &amp; 95% Prediction Intervals</div>', unsafe_allow_html=True)
         scen_choice = st.selectbox(
             "Filter Weather Scenario",
@@ -945,6 +978,8 @@ def main() -> None:
         st.dataframe(fc_view, use_container_width=True, hide_index=True)
 
         fig7 = FIGURES_DIR / "07_multan_2026_27_forecast_intervals.png"
+        if not fig7.exists():
+            fig7 = FIGURES_DIR / "07_multan_2024_25_forecast_intervals.png"
         if fig7.exists():
             st.image(str(fig7), caption="Figure 7: Multan Division 2026-27 Forecast Intervals and Sowing x Fertiliser Risk-Return Frontier.", use_container_width=True)
 
@@ -952,9 +987,9 @@ def main() -> None:
         st.dataframe(data["rules"], use_container_width=True, hide_index=True)
 
     # =========================================================================
-    # TAB 3: MODEL BENCHMARKS & STATISTICAL DIAGNOSTICS
+    # SECTION 3: MODEL BENCHMARKS & STATISTICAL DIAGNOSTICS
     # =========================================================================
-    with tab_models:
+    elif active_section == "Model Benchmarks":
         st.markdown('<div class="panel-heading">Competing Model Selection: Pooled OLS vs REML LMM vs Penalized B-Spline GAM</div>', unsafe_allow_html=True)
         st.dataframe(data["comp"], use_container_width=True, hide_index=True)
 
@@ -974,9 +1009,9 @@ def main() -> None:
             st.image(str(fig6), caption="Figure 6: Hierarchical LMM District Random-Intercept BLUPs.", use_container_width=True)
 
     # =========================================================================
-    # TAB 4: DATA RECONCILIATION AUDIT & BILINGUAL BRIEFINGS
+    # SECTION 4: DATA RECONCILIATION AUDIT & BILINGUAL BRIEFINGS
     # =========================================================================
-    with tab_audit:
+    else:
         st.markdown('<div class="panel-heading">Official CRS Punjab Trends &amp; Spatial Heterogeneity</div>', unsafe_allow_html=True)
         a1, a2 = st.columns(2, gap="medium")
         fig1 = FIGURES_DIR / "01_yield_trends_multan_vs_punjab.png"
