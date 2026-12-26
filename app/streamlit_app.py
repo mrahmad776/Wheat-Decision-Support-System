@@ -46,6 +46,13 @@ WHEAT_SUPPORT_PRICE_PKR_PER_KG = getattr(settings, "WHEAT_SUPPORT_PRICE_PKR_PER_
 KG_PER_MAUND_ACRE = MAUND_METRIC_KG * ACRES_PER_HECTARE
 DOWNSIDE_FLOOR_KG_HA = 3200.0
 
+NAV_SECTIONS = [
+    "Risk Simulator",
+    "2026-27 Forecasts",
+    "Model Benchmarks",
+    "Audit & Briefs",
+]
+
 st.set_page_config(
     page_title="Punjab Wheat Yield Decision Support | Multan Division",
     layout="wide",
@@ -54,10 +61,10 @@ st.set_page_config(
 
 # -----------------------------------------------------------------------------
 # EDITORIAL AGRICULTURAL DESIGN SYSTEM (Desktop + Mobile + Dark-Mode Proof)
-# - Warm paper canvas (#F6F4EF), crisp 1px hairlines (#D4CFC2), flat surfaces
+# - Warm paper canvas (#F6F4EF), crisp 1px hairlines (#CFC9BA), flat surfaces
 # - IBM Plex Serif / Sans / Mono typography, sharp 2px geometry, zero emojis
-# - Bulletproof segmented editorial nav bar (replaces fragile mobile st.tabs)
-# - Explicit dark-ink lock on header Material icons (>> sidebar toggle)
+# - Bulletproof button-based navigation bar (1x4 desktop, 2x2 mobile) with
+#   high-contrast dark ink on inactive buttons and Forest Green on active
 # -----------------------------------------------------------------------------
 EDITORIAL_CSS = """
 <style>
@@ -69,12 +76,12 @@ EDITORIAL_CSS = """
     --bg-surface: #ECE8DF;
     --bg-card: #FAF8F4;
     --ink-primary: #1B1F1D;
-    --ink-secondary: #4D544F;
-    --ink-muted: #6C736E;
+    --ink-secondary: #3E4540;
+    --ink-muted: #5A625D;
     --accent-forest: #1E3A2F;
     --accent-ochre: #9A5B13;
     --alert-rust: #8F2D2D;
-    --border-hairline: #D4CFC2;
+    --border-hairline: #CFC9BA;
     --primary-color: #1E3A2F;
 }
 
@@ -85,7 +92,7 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stMain"], .stApp {
     font-family: 'IBM Plex Sans', Georgia, serif !important;
 }
 
-/* Header: make top-left sidebar toggle (>>) crisp & unmistakable on mobile */
+/* Header: keep top-left sidebar toggle (>>) crisp & dark on mobile */
 [data-testid="stHeader"] {
     background-color: var(--bg-canvas) !important;
     border-bottom: none !important;
@@ -160,16 +167,16 @@ section[data-testid="stSidebar"] > div {
     gap: 0.55rem !important;
 }
 
-/* Force dark text on EVERY widget label, caption, radio option, tooltip inside app & sidebar */
+/* Force dark text on EVERY label, caption, radio option, markdown inside app & sidebar */
 [data-testid="stWidgetLabel"],
-[data-testid="stWidgetLabel"] p,
-[data-testid="stWidgetLabel"] label,
+[data-testid="stWidgetLabel"] *,
 [data-testid="stCaptionContainer"],
-[data-testid="stCaptionContainer"] p,
+[data-testid="stCaptionContainer"] *,
+[data-testid="stRadio"] label,
+[data-testid="stRadio"] label *,
 [data-testid="stSidebar"] p,
 [data-testid="stSidebar"] span,
 [data-testid="stSidebar"] label,
-[data-testid="stSidebar"] [data-testid="stRadio"] label p,
 [data-testid="stExpander"] summary,
 [data-testid="stExpander"] p {
     color: var(--ink-primary) !important;
@@ -217,18 +224,10 @@ section[data-testid="stSidebar"] > div {
     font-weight: 600 !important;
 }
 
-/* Force Forest Green on ALL Sliders & Sidebar Radio Buttons */
-[data-testid="stSlider"] [data-baseweb="slider"] [role="slider"] {
+/* Force Forest Green on ALL Sliders */
+[data-testid="stSlider"] [role="slider"] {
     background-color: var(--accent-forest) !important;
     border: 2px solid var(--accent-forest) !important;
-}
-
-[data-testid="stSlider"] [data-baseweb="slider"] > div > div {
-    background-color: #D4CFC2 !important;
-}
-
-[data-testid="stSlider"] [data-baseweb="slider"] > div > div > div:first-child {
-    background-color: var(--accent-forest) !important;
 }
 
 [data-testid="stSliderThumbValue"],
@@ -238,15 +237,6 @@ section[data-testid="stSidebar"] > div {
     font-family: 'IBM Plex Mono', monospace !important;
     font-size: 11.5px !important;
     background: transparent !important;
-}
-
-[data-testid="stSidebar"] [data-testid="stRadio"] [role="radiogroup"] label > div:first-child {
-    border-color: var(--accent-forest) !important;
-    background-color: var(--bg-card) !important;
-}
-
-[data-testid="stSidebar"] [data-testid="stRadio"] [role="radiogroup"] label > div:first-child > div {
-    background-color: var(--accent-forest) !important;
 }
 
 .sidebar-title {
@@ -319,66 +309,59 @@ h1, h2, h3, .editorial-title {
 }
 
 /* =========================================================================
-   BULLETPROOF EDITORIAL NAVIGATION BAR (Main Area st.radio styled as tabs)
-   - Desktop: 4 crisp tabs in 1 row
-   - Mobile : Clean 2x2 grid - ALL 4 tabs 100% readable, zero black '>' arrow,
-              zero faded white text, zero Streamlit red underline
+   BULLETPROOF EDITORIAL NAVIGATION BUTTONS (Primary = Active, Secondary = Inactive)
+   Zero radio dots, zero invisible white text, high-contrast dark ink everywhere.
    ========================================================================= */
-[data-testid="stMain"] [data-testid="stRadio"] {
-    margin-top: 2px !important;
-    margin-bottom: 10px !important;
+.stButton > button, .stDownloadButton > button {
+    border-radius: 2px !important;
+    font-family: 'IBM Plex Mono', monospace !important;
+    font-size: 11.5px !important;
+    letter-spacing: 0.04em !important;
+    text-transform: uppercase !important;
+    padding: 8px 10px !important;
+    min-height: 38px !important;
+    transition: none !important;
 }
 
-[data-testid="stMain"] [data-testid="stRadio"] [role="radiogroup"] {
-    display: grid !important;
-    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-    gap: 6px !important;
-    width: 100% !important;
-    border-bottom: 1px solid var(--border-hairline);
-    padding-bottom: 10px;
+/* Active Nav Button & Download Buttons: Solid Forest Green + Cream Text */
+.stButton > button[kind="primary"],
+.stButton > button[data-testid="stBaseButton-primary"],
+.stDownloadButton > button {
+    background-color: var(--accent-forest) !important;
+    border: 1px solid var(--accent-forest) !important;
+    color: #F6F4EF !important;
 }
 
-[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] {
+.stButton > button[kind="primary"] *,
+.stButton > button[data-testid="stBaseButton-primary"] *,
+.stDownloadButton > button * {
+    color: #F6F4EF !important;
+    font-weight: 600 !important;
+}
+
+/* Inactive Nav Buttons: Crisp Light Card + Dark High-Contrast Text */
+.stButton > button[kind="secondary"],
+.stButton > button[data-testid="stBaseButton-secondary"] {
     background-color: var(--bg-card) !important;
     border: 1px solid var(--border-hairline) !important;
-    border-radius: 2px !important;
-    padding: 8px 10px !important;
-    margin: 0 !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    text-align: center !important;
-    cursor: pointer !important;
-    min-height: 36px !important;
-    box-sizing: border-box !important;
-}
-
-/* Hide radio circle dot ONLY in main top navigation bar */
-[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] > div:first-child {
-    display: none !important;
-}
-
-[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] p,
-[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] span {
-    font-family: 'IBM Plex Mono', monospace !important;
-    font-size: 11px !important;
-    font-weight: 500 !important;
-    text-transform: uppercase !important;
-    letter-spacing: 0.04em !important;
     color: var(--ink-primary) !important;
-    margin: 0 !important;
-    line-height: 1.25 !important;
 }
 
-[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"]:has(input:checked) {
-    background-color: var(--accent-forest) !important;
+.stButton > button[kind="secondary"] *,
+.stButton > button[data-testid="stBaseButton-secondary"] * {
+    color: var(--ink-primary) !important;
+    font-weight: 600 !important;
+}
+
+.stButton > button[kind="secondary"]:hover,
+.stButton > button[data-testid="stBaseButton-secondary"]:hover {
+    background-color: var(--bg-surface) !important;
     border-color: var(--accent-forest) !important;
 }
 
-[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"]:has(input:checked) p,
-[data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"]:has(input:checked) span {
-    color: #F6F4EF !important;
-    font-weight: 600 !important;
+.nav-divider {
+    border-bottom: 1px solid var(--border-hairline);
+    margin: 4px 0 12px 0;
 }
 
 /* 4-Column Architectural KPI Strip (Desktop) -> Clean 2x2 Bordered Grid (Mobile) */
@@ -388,7 +371,7 @@ h1, h2, h3, .editorial-title {
     border: 1px solid var(--border-hairline);
     background-color: var(--bg-card);
     border-radius: 2px;
-    margin: 8px 0 16px 0;
+    margin: 6px 0 16px 0;
     width: 100%;
     box-sizing: border-box;
     overflow: hidden;
@@ -499,18 +482,6 @@ h1, h2, h3, .editorial-title {
     50% { opacity: 0.95; }
 }
 
-.stButton > button, .stDownloadButton > button {
-    background-color: var(--accent-forest) !important;
-    color: #F6F4EF !important;
-    border: 1px solid var(--accent-forest) !important;
-    border-radius: 2px !important;
-    font-family: 'IBM Plex Mono', monospace !important;
-    font-size: 11.5px !important;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    padding: 7px 14px !important;
-}
-
 [data-testid="stDataFrame"] {
     border: 1px solid var(--border-hairline);
     border-radius: 2px;
@@ -571,20 +542,22 @@ h1, h2, h3, .editorial-title {
     .masthead-sub {
         font-size: 12px;
     }
-    /* Clean 2x2 Navigation Grid on Mobile - all 4 options crystal clear & tappable */
-    [data-testid="stMain"] [data-testid="stRadio"] [role="radiogroup"] {
+    /* Keep the 4-button nav bar in a crisp 2x2 grid on mobile phones */
+    [data-testid="stElementContainer"]:has(.nav-marker) + [data-testid="stHorizontalBlock"],
+    [data-testid="stElementContainer"]:has(.nav-marker) + [data-testid="stLayoutWrapper"] [data-testid="stHorizontalBlock"] {
+        display: grid !important;
         grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
         gap: 6px !important;
-        padding-bottom: 8px;
     }
-    [data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] {
-        padding: 8px 6px !important;
-        min-height: 38px !important;
+    [data-testid="stElementContainer"]:has(.nav-marker) + [data-testid="stHorizontalBlock"] > [data-testid="stColumn"],
+    [data-testid="stElementContainer"]:has(.nav-marker) + [data-testid="stLayoutWrapper"] [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+        width: 100% !important;
+        min-width: 0 !important;
     }
-    [data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] p,
-    [data-testid="stMain"] [data-testid="stRadio"] label[data-baseweb="radio"] span {
-        font-size: 10px !important;
-        letter-spacing: 0.03em !important;
+    .stButton > button {
+        font-size: 10.2px !important;
+        padding: 7px 6px !important;
+        min-height: 36px !important;
     }
     .kpi-cell {
         padding: 10px 10px;
@@ -756,6 +729,9 @@ def main() -> None:
         st.error(str(exc))
         st.stop()
 
+    if "active_section" not in st.session_state:
+        st.session_state["active_section"] = NAV_SECTIONS[0]
+
     st.markdown(
         """
         <div class="masthead">
@@ -818,18 +794,22 @@ def main() -> None:
 
         st.caption("Metric std: 1 Maund = 40 kg | Wheat price: PKR 97.5/kg")
 
-    # Bulletproof 4-Section Editorial Nav (1x4 desktop, 2x2 mobile, zero hidden tabs)
-    active_section = st.radio(
-        "Section Navigation",
-        [
-            "Risk Simulator",
-            "2026-27 Forecasts",
-            "Model Benchmarks",
-            "Audit & Briefs",
-        ],
-        horizontal=True,
-        label_visibility="collapsed",
-    )
+    # Bulletproof 4-Button Navigation Bar (1x4 desktop, 2x2 mobile, dark high-contrast text)
+    st.markdown('<div class="nav-marker"></div>', unsafe_allow_html=True)
+    nav_cols = st.columns(4, gap="small")
+    for col, section_name in zip(nav_cols, NAV_SECTIONS):
+        is_active = st.session_state["active_section"] == section_name
+        if col.button(
+            section_name,
+            key=f"nav_{section_name}",
+            type="primary" if is_active else "secondary",
+            use_container_width=True,
+        ):
+            st.session_state["active_section"] = section_name
+            st.rerun()
+
+    st.markdown('<div class="nav-divider"></div>', unsafe_allow_html=True)
+    active_section = st.session_state["active_section"]
 
     # =========================================================================
     # SECTION 1: LIVE FIELD RISK SIMULATOR
