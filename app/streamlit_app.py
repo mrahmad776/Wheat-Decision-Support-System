@@ -2,8 +2,8 @@
 Multan Division Wheat Yield Decision-Support System (Streamlit UI)
 ------------------------------------------------------------------
 Editorial, print-inspired agronomic interface built for Punjab Agriculture
-Extension Officers. Powered live by the fitted Penalized B-Spline GAM bundle
-(outputs/models/gam_model_bundle.pkl) and official 9-season CRS Punjab records.
+Extension Officers. Fully responsive across desktop and mobile devices, and
+immune to OS dark-mode color-inversion bugs on Streamlit Community Cloud.
 
 Run locally:
     streamlit run app/streamlit_app.py
@@ -49,20 +49,23 @@ DOWNSIDE_FLOOR_KG_HA = 3200.0
 st.set_page_config(
     page_title="Punjab Wheat Yield Decision Support | Multan Division",
     layout="wide",
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="auto",
 )
 
 # -----------------------------------------------------------------------------
-# EDITORIAL AGRICULTURAL DESIGN SYSTEM (Tight Sidebar + Above-the-Fold Canvas)
-# Warm paper canvas (#F6F4EF), crisp 1px hairlines (#D4CFC2), flat surfaces,
-# IBM Plex Serif / Sans / Mono typography, sharp 2px geometry, forest-green
-# controls (zero Streamlit red leaks), zero emojis.
+# EDITORIAL AGRICULTURAL DESIGN SYSTEM (Desktop + Mobile + Dark-Mode Proof)
+# - Warm paper canvas (#F6F4EF), crisp 1px hairlines (#D4CFC2), flat surfaces
+# - IBM Plex Serif / Sans / Mono typography, sharp 2px geometry, zero emojis
+# - Explicit light-ink enforcement on ALL Streamlit widgets so Android/iOS
+#   Dark Mode never turns labels white or selectboxes charcoal
+# - Responsive 4-col (desktop) -> 2x2 bordered (mobile) KPI strip with zero overflow
 # -----------------------------------------------------------------------------
 EDITORIAL_CSS = """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600;700&display=swap');
 
 :root {
+    color-scheme: light !important;
     --bg-canvas: #F6F4EF;
     --bg-surface: #ECE8DF;
     --bg-card: #FAF8F4;
@@ -73,47 +76,61 @@ EDITORIAL_CSS = """
     --accent-ochre: #9A5B13;
     --alert-rust: #8F2D2D;
     --border-hairline: #D4CFC2;
+    --primary-color: #1E3A2F;
 }
 
-html, body, [data-testid="stAppViewContainer"], [data-testid="stMain"] {
+/* Force light canvas & dark ink globally (blocks mobile OS dark-mode bleed) */
+html, body, [data-testid="stAppViewContainer"], [data-testid="stMain"], .stApp {
     background-color: var(--bg-canvas) !important;
     color: var(--ink-primary) !important;
     font-family: 'IBM Plex Sans', Georgia, serif !important;
 }
 
-/* Clean minimal header: hide Deploy button & top chrome clutter */
+/* Header: keep sidebar toggle visible & dark on mobile, hide Deploy/Stop clutter */
 [data-testid="stHeader"] {
-    background-color: transparent !important;
+    background-color: var(--bg-canvas) !important;
     border-bottom: none !important;
-    height: 1.8rem !important;
+    height: 2.4rem !important;
+}
+
+[data-testid="stHeader"] button,
+[data-testid="stHeader"] svg,
+[data-testid="collapsedControl"] button,
+[data-testid="collapsedControl"] svg,
+[data-testid="stSidebarCollapseButton"] button,
+[data-testid="stSidebarCollapseButton"] svg {
+    color: var(--ink-primary) !important;
+    fill: var(--ink-primary) !important;
 }
 
 [data-testid="stDeployButton"],
 [data-testid="stAppDeployButton"],
 .stAppDeployButton,
-[data-testid="stToolbarActions"],
+[data-testid="stStatusWidget"],
 [data-testid="stMainMenu"] {
     display: none !important;
 }
 
-/* Pull main container tightly to top so KPI strip + chart + delta card fit cleanly */
+/* Main container spacing */
 .block-container, [data-testid="stMainBlockContainer"] {
-    padding-top: 0.75rem !important;
-    padding-bottom: 1.4rem !important;
+    padding-top: 2.2rem !important;
+    padding-bottom: 2.2rem !important;
     padding-left: 2.0rem !important;
     padding-right: 2.0rem !important;
     max-width: 1360px !important;
 }
 
-/* SIDEBAR: Eliminate huge top whitespace & align with main masthead */
-[data-testid="stSidebar"] {
+/* SIDEBAR: Light parchment surface + guaranteed dark readable text on ALL devices */
+[data-testid="stSidebar"],
+section[data-testid="stSidebar"] > div {
     background-color: var(--bg-surface) !important;
     border-right: 1px solid var(--border-hairline) !important;
+    color: var(--ink-primary) !important;
 }
 
 [data-testid="stSidebarHeader"] {
-    height: 2.0rem !important;
-    min-height: 2.0rem !important;
+    height: 2.2rem !important;
+    min-height: 2.2rem !important;
     padding: 0.35rem 0.75rem 0 0.75rem !important;
     margin-bottom: 0 !important;
 }
@@ -126,11 +143,103 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stMain"] {
     padding-top: 0.15rem !important;
     padding-left: 1.05rem !important;
     padding-right: 1.05rem !important;
-    padding-bottom: 1.0rem !important;
+    padding-bottom: 3.5rem !important;
 }
 
 [data-testid="stSidebar"] [data-testid="stVerticalBlock"] {
-    gap: 0.52rem !important;
+    gap: 0.55rem !important;
+}
+
+/* Force dark text on EVERY widget label, caption, radio option, tooltip inside app & sidebar */
+[data-testid="stWidgetLabel"],
+[data-testid="stWidgetLabel"] p,
+[data-testid="stWidgetLabel"] label,
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] p,
+[data-testid="stRadio"] label,
+[data-testid="stRadio"] label p,
+[data-testid="stRadio"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label,
+[data-testid="stExpander"] summary,
+[data-testid="stExpander"] p {
+    color: var(--ink-primary) !important;
+}
+
+[data-testid="stCaptionContainer"] p {
+    color: var(--ink-secondary) !important;
+    font-size: 12px !important;
+}
+
+/* Force light card styling on Selectboxes & dropdown menus (fixes dark charcoal boxes on mobile) */
+[data-testid="stSelectbox"] [data-baseweb="select"] > div,
+[data-baseweb="select"] > div {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border-hairline) !important;
+    border-radius: 2px !important;
+    color: var(--ink-primary) !important;
+}
+
+[data-baseweb="select"] span,
+[data-baseweb="select"] input,
+[data-baseweb="select"] svg {
+    color: var(--ink-primary) !important;
+    fill: var(--ink-primary) !important;
+}
+
+[data-baseweb="popover"],
+[data-baseweb="popover"] ul,
+[data-baseweb="menu"] {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border-hairline) !important;
+}
+
+[data-baseweb="menu"] li,
+[data-baseweb="menu"] li div,
+[role="option"] {
+    background-color: var(--bg-card) !important;
+    color: var(--ink-primary) !important;
+}
+
+[role="option"]:hover,
+[role="option"][aria-selected="true"] {
+    background-color: var(--bg-surface) !important;
+    color: var(--accent-forest) !important;
+    font-weight: 600 !important;
+}
+
+/* Force Forest Green on ALL Sliders & Radio Buttons (eliminates Streamlit red) */
+[data-testid="stSlider"] [data-baseweb="slider"] [role="slider"] {
+    background-color: var(--accent-forest) !important;
+    border: 2px solid var(--accent-forest) !important;
+}
+
+[data-testid="stSlider"] [data-baseweb="slider"] > div > div {
+    background-color: #D4CFC2 !important;
+}
+
+[data-testid="stSlider"] [data-baseweb="slider"] > div > div > div:first-child {
+    background-color: var(--accent-forest) !important;
+}
+
+[data-testid="stSliderThumbValue"],
+[data-testid="stSliderTickBarMin"],
+[data-testid="stSliderTickBarMax"] {
+    color: var(--accent-forest) !important;
+    font-family: 'IBM Plex Mono', monospace !important;
+    font-size: 11.5px !important;
+    background: transparent !important;
+}
+
+/* Radio circle accent override */
+[data-testid="stRadio"] [role="radiogroup"] label > div:first-child {
+    border-color: var(--accent-forest) !important;
+    background-color: var(--bg-card) !important;
+}
+
+[data-testid="stRadio"] [role="radiogroup"] label > div:first-child > div {
+    background-color: var(--accent-forest) !important;
 }
 
 .sidebar-title {
@@ -139,13 +248,12 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stMain"] {
     font-weight: 700 !important;
     color: var(--ink-primary) !important;
     margin: 0 0 2px 0 !important;
-    padding: 0 !important;
     line-height: 1.2 !important;
 }
 
 .sidebar-desc {
     font-size: 12px;
-    color: var(--ink-secondary);
+    color: var(--ink-secondary) !important;
     line-height: 1.4;
     margin-bottom: 6px;
     padding-bottom: 8px;
@@ -157,40 +265,10 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stMain"] {
     font-size: 10.5px;
     text-transform: uppercase;
     letter-spacing: 0.09em;
-    color: var(--accent-forest);
+    color: var(--accent-forest) !important;
     border-top: 1px solid var(--border-hairline);
     padding-top: 8px;
     margin-top: 4px;
-}
-
-/* Override Streamlit default red sliders & radio buttons to Forest Green */
-[data-testid="stSlider"] [data-baseweb="slider"] [role="slider"] {
-    background-color: var(--accent-forest) !important;
-    border-color: var(--accent-forest) !important;
-}
-
-[data-testid="stSlider"] [data-baseweb="slider"] > div > div > div {
-    background-color: var(--accent-forest) !important;
-}
-
-[data-testid="stSliderThumbValue"],
-[data-testid="stSliderTickBarMin"],
-[data-testid="stSliderTickBarMax"] {
-    color: var(--accent-forest) !important;
-    font-family: 'IBM Plex Mono', monospace !important;
-    font-size: 11.5px !important;
-}
-
-[data-testid="stRadio"] [role="radiogroup"] label div[data-checked="true"] {
-    background-color: var(--accent-forest) !important;
-    border-color: var(--accent-forest) !important;
-}
-
-/* Clean Selectbox border */
-[data-testid="stSelectbox"] [data-baseweb="select"] > div {
-    background-color: var(--bg-card) !important;
-    border-color: var(--border-hairline) !important;
-    border-radius: 2px !important;
 }
 
 h1, h2, h3, .editorial-title {
@@ -199,27 +277,28 @@ h1, h2, h3, .editorial-title {
     letter-spacing: -0.015em;
 }
 
-/* Clean Masthead: compact single-line title */
+/* Clean Masthead */
 .masthead {
     border-bottom: 1px solid var(--border-hairline);
-    padding: 0 0 8px 0;
-    margin-bottom: 8px;
+    padding: 0 0 10px 0;
+    margin-bottom: 10px;
 }
 
 .masthead-kicker {
     font-family: 'IBM Plex Mono', monospace;
     font-size: 10.5px;
     text-transform: uppercase;
-    letter-spacing: 0.11em;
-    color: var(--accent-ochre);
-    margin-bottom: 2px;
+    letter-spacing: 0.1em;
+    color: var(--accent-ochre) !important;
+    margin-bottom: 3px;
+    line-height: 1.35;
 }
 
 .masthead-title {
     font-family: 'IBM Plex Serif', Georgia, serif !important;
     font-size: 24px !important;
     font-weight: 700 !important;
-    line-height: 1.18 !important;
+    line-height: 1.2 !important;
     color: var(--ink-primary) !important;
     margin: 0 !important;
     padding: 0 !important;
@@ -227,15 +306,18 @@ h1, h2, h3, .editorial-title {
 
 .masthead-sub {
     font-size: 12.5px;
-    color: var(--ink-secondary);
-    margin-top: 3px;
+    color: var(--ink-secondary) !important;
+    margin-top: 4px;
+    line-height: 1.45;
 }
 
-/* Override ALL Streamlit red tab highlights/borders/outlines cleanly */
+/* Tabs: forest-green active indicator, readable inactive labels, zero black overflow box */
 .stTabs [data-baseweb="tab-list"] {
-    gap: 24px;
+    gap: 20px;
     border-bottom: 1px solid var(--border-hairline) !important;
     background: transparent !important;
+    flex-wrap: wrap !important;
+    overflow: visible !important;
 }
 
 .stTabs [data-baseweb="tab-border"] {
@@ -252,7 +334,7 @@ h1, h2, h3, .editorial-title {
     font-family: 'IBM Plex Mono', monospace !important;
     font-size: 11.5px !important;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.04em;
     color: var(--ink-secondary) !important;
     background: transparent !important;
     border: none !important;
@@ -261,33 +343,45 @@ h1, h2, h3, .editorial-title {
     padding: 7px 2px !important;
 }
 
-.stTabs [data-baseweb="tab"]:focus,
-.stTabs [data-baseweb="tab"]:active {
-    outline: none !important;
-    border: none !important;
+.stTabs [data-baseweb="tab"] p {
+    color: inherit !important;
+    font-family: 'IBM Plex Mono', monospace !important;
+    font-size: 11.5px !important;
 }
 
 .stTabs [aria-selected="true"] {
     color: var(--accent-forest) !important;
     font-weight: 600 !important;
+    border-bottom: 2px solid var(--accent-forest) !important;
 }
 
-/* 4-Column KPI Strip with locked single-line labels & aligned baselines */
+/* Hide Streamlit mobile tab overflow black gradient arrow when tabs wrap cleanly */
+.stTabs button[aria-label="scroll right"],
+.stTabs button[aria-label="scroll left"] {
+    display: none !important;
+}
+
+/* 4-Column Architectural KPI Strip (Desktop) -> Clean 2x2 Bordered Grid (Mobile) */
 .kpi-strip {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     border: 1px solid var(--border-hairline);
     background-color: var(--bg-card);
     border-radius: 2px;
-    margin: 6px 0 14px 0;
+    margin: 8px 0 16px 0;
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
 }
 
 .kpi-cell {
-    padding: 10px 14px;
+    padding: 11px 14px;
     border-right: 1px solid var(--border-hairline);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    min-width: 0;
+    box-sizing: border-box;
 }
 
 .kpi-cell:last-child {
@@ -298,47 +392,50 @@ h1, h2, h3, .editorial-title {
     font-family: 'IBM Plex Mono', monospace;
     font-size: 10px;
     text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--ink-muted);
+    letter-spacing: 0.07em;
+    color: var(--ink-muted) !important;
     margin-bottom: 5px;
-    white-space: nowrap;
+    line-height: 1.3;
+    overflow-wrap: break-word;
 }
 
 .kpi-value {
     font-family: 'IBM Plex Mono', monospace;
     font-size: 20px;
     font-weight: 600;
-    color: var(--ink-primary);
-    line-height: 1.15;
+    color: var(--ink-primary) !important;
+    line-height: 1.18;
+    overflow-wrap: break-word;
 }
 
-.kpi-value.forest { color: var(--accent-forest); }
-.kpi-value.ochre { color: var(--accent-ochre); }
-.kpi-value.rust { color: var(--alert-rust); }
+.kpi-value.forest { color: var(--accent-forest) !important; }
+.kpi-value.ochre { color: var(--accent-ochre) !important; }
+.kpi-value.rust { color: var(--alert-rust) !important; }
 
 .kpi-note {
     font-size: 11.5px;
-    color: var(--ink-secondary);
+    color: var(--ink-secondary) !important;
     margin-top: 4px;
+    line-height: 1.35;
 }
 
 .panel-box {
     background-color: var(--bg-card);
     border: 1px solid var(--border-hairline);
     border-radius: 2px;
-    padding: 11px 14px;
-    margin-bottom: 10px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
 }
 
 .panel-heading {
     font-family: 'IBM Plex Mono', monospace;
     font-size: 10.5px;
     text-transform: uppercase;
-    letter-spacing: 0.09em;
-    color: var(--accent-forest);
+    letter-spacing: 0.08em;
+    color: var(--accent-forest) !important;
     border-bottom: 1px solid var(--border-hairline);
-    padding-bottom: 4px;
-    margin-bottom: 8px;
+    padding-bottom: 5px;
+    margin-bottom: 9px;
 }
 
 .verdict-banner {
@@ -346,14 +443,27 @@ h1, h2, h3, .editorial-title {
     border: 1px solid var(--border-hairline);
     border-top: 2px solid var(--accent-forest);
     border-radius: 2px;
-    padding: 10px 13px;
+    padding: 11px 14px;
     margin-top: 2px;
-    font-size: 12.8px;
-    line-height: 1.48;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--ink-primary) !important;
 }
 
 .verdict-banner.warn {
     border-top-color: var(--alert-rust);
+}
+
+.mobile-hint {
+    display: none;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-hairline);
+    border-radius: 2px;
+    padding: 7px 10px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    color: var(--accent-forest) !important;
+    margin-bottom: 10px;
 }
 
 .skeleton-bar {
@@ -386,16 +496,87 @@ h1, h2, h3, .editorial-title {
     border-radius: 2px;
 }
 
-.footer-legal {
-    border-top: 1px solid var(--border-hairline);
-    margin-top: 20px;
-    padding-top: 10px;
-    font-size: 12px;
-    color: var(--ink-muted);
+[data-testid="stExpander"] {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border-hairline) !important;
+    border-radius: 2px !important;
 }
 
+.footer-legal {
+    border-top: 1px solid var(--border-hairline);
+    margin-top: 22px;
+    padding-top: 12px;
+    padding-bottom: 36px;
+    font-size: 12px;
+    color: var(--ink-muted) !important;
+}
+
+/* =========================================================================
+   TABLET & MOBILE RESPONSIVE BREAKPOINTS (Zero Overflow, Clean 2x2 Grid)
+   ========================================================================= */
 @media (max-width: 900px) {
-    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .kpi-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .kpi-cell {
+        border-right: 1px solid var(--border-hairline);
+        border-bottom: 1px solid var(--border-hairline);
+    }
+    .kpi-cell:nth-child(2n) {
+        border-right: none;
+    }
+    .kpi-cell:nth-last-child(-n+2) {
+        border-bottom: none;
+    }
+}
+
+@media (max-width: 640px) {
+    .block-container, [data-testid="stMainBlockContainer"] {
+        padding-top: 2.6rem !important;
+        padding-left: 0.85rem !important;
+        padding-right: 0.85rem !important;
+        padding-bottom: 4.5rem !important;
+    }
+    .mobile-hint {
+        display: block;
+    }
+    .masthead-kicker {
+        font-size: 9.5px;
+        letter-spacing: 0.08em;
+    }
+    .masthead-title {
+        font-size: 20px !important;
+        line-height: 1.22 !important;
+    }
+    .masthead-sub {
+        font-size: 12px;
+    }
+    .stTabs [data-baseweb="tab-list"] {
+        gap: 10px 14px;
+        padding-bottom: 4px;
+    }
+    .stTabs [data-baseweb="tab"],
+    .stTabs [data-baseweb="tab"] p {
+        font-size: 10.5px !important;
+        padding: 5px 1px !important;
+    }
+    .kpi-cell {
+        padding: 10px 10px;
+    }
+    .kpi-label {
+        font-size: 9px;
+        letter-spacing: 0.05em;
+    }
+    .kpi-value {
+        font-size: 16px;
+    }
+    .kpi-note {
+        font-size: 10.5px;
+    }
+    .verdict-banner {
+        font-size: 12.5px;
+        padding: 10px 12px;
+    }
 }
 </style>
 """
@@ -553,6 +734,9 @@ def main() -> None:
                 Official 9-Season CRS Punjab Records (2015-16 to 2023-24) paired with Penalized B-Spline GAM Uncertainty Forecasting
             </div>
         </div>
+        <div class="mobile-hint">
+            Tip: Tap the top-left menu arrow to adjust District, Sowing Date, Fertiliser, and March Weather inputs.
+        </div>
         """,
         unsafe_allow_html=True,
     )
@@ -603,12 +787,13 @@ def main() -> None:
 
         st.caption("Metric std: 1 Maund = 40 kg | Wheat price: PKR 97.5/kg")
 
+    # Compact tab labels so all 4 tabs display cleanly on mobile without dark scroll arrows
     tab_sim, tab_fc, tab_models, tab_audit = st.tabs(
         [
-            "Field Risk Simulator",
-            "2024-25 Multan Forecasts",
-            "Model Benchmarks & Diagnostics",
-            "Data Audit & Briefings",
+            "Risk Simulator",
+            "2024-25 Forecasts",
+            "Model Benchmarks",
+            "Audit & Briefs",
         ]
     )
 
@@ -641,19 +826,19 @@ def main() -> None:
                     <div class="kpi-note">{sim['mean_mds']:.1f} maunds / acre (40 kg std)</div>
                 </div>
                 <div class="kpi-cell">
-                    <div class="kpi-label">95% Prediction Range</div>
-                    <div class="kpi-value">{sim['pi_low_kg']:,.0f} - {sim['pi_high_kg']:,.0f}</div>
-                    <div class="kpi-note">P10 worst-case floor: {sim['p10_kg']:,.0f} kg/ha</div>
+                    <div class="kpi-label">95% Yield Range</div>
+                    <div class="kpi-value">{sim['pi_low_kg']:,.0f}&ndash;{sim['pi_high_kg']:,.0f}</div>
+                    <div class="kpi-note">P10 floor: {sim['p10_kg']:,.0f} kg/ha</div>
                 </div>
                 <div class="kpi-cell">
-                    <div class="kpi-label">Downside Risk (&lt;3,200)</div>
+                    <div class="kpi-label">Risk (&lt;3,200 kg/ha)</div>
                     <div class="kpi-value {risk_cls}">{sim['risk_below_3200']:.1f}%</div>
                     <div class="kpi-note">Prob. below break-even yield</div>
                 </div>
                 <div class="kpi-cell">
-                    <div class="kpi-label">Net Margin / Hectare</div>
+                    <div class="kpi-label">Net Margin / Ha</div>
                     <div class="kpi-value">PKR {sim['net_margin_pkr']:,.0f}</div>
-                    <div class="kpi-note">Fertiliser spend: PKR {sim['fert_cost_pkr']:,.0f} / ha</div>
+                    <div class="kpi-note">Fertiliser: PKR {sim['fert_cost_pkr']:,.0f} / ha</div>
                 </div>
             </div>
             """,
@@ -664,14 +849,15 @@ def main() -> None:
 
         with col_left:
             st.markdown('<div class="panel-heading">Predictive Yield Distribution (2,000 Monte Carlo Draws)</div>', unsafe_allow_html=True)
-            fig, ax = plt.subplots(figsize=(7.2, 3.15))
-            ax.hist(sim["draws"], bins=34, color="#1E3A2F", alpha=0.80, edgecolor="#FAF8F4", linewidth=0.6)
-            ax.axvline(sim["mean_kg"], color="#9A5B13", linewidth=2.2, label=f"Expected Mean ({sim['mean_kg']:,.0f} kg/ha)")
-            ax.axvline(DOWNSIDE_FLOOR_KG_HA, color="#8F2D2D", linestyle="--", linewidth=1.8, label="Break-Even Floor (3,200 kg/ha)")
+            fig, ax = plt.subplots(figsize=(7.0, 3.6))
+            ax.hist(sim["draws"], bins=32, color="#1E3A2F", alpha=0.82, edgecolor="#FAF8F4", linewidth=0.6)
+            ax.axvline(sim["mean_kg"], color="#9A5B13", linewidth=2.3, label=f"Expected Mean ({sim['mean_kg']:,.0f} kg/ha)")
+            ax.axvline(DOWNSIDE_FLOOR_KG_HA, color="#8F2D2D", linestyle="--", linewidth=1.9, label="Break-Even Floor (3,200 kg/ha)")
             ax.axvspan(sim["pi_low_kg"], sim["pi_high_kg"], color="#D4CFC2", alpha=0.35, label="95% Prediction Interval")
-            ax.set_xlabel("Simulated Farm Yield (kg / ha)", fontsize=9.0)
-            ax.set_ylabel("Simulation Count", fontsize=9.0)
-            ax.legend(loc="upper left", frameon=True, facecolor="#FAF8F4", edgecolor="#D4CFC2", fontsize=8.2)
+            ax.set_xlabel("Simulated Farm Yield (kg / ha)", fontsize=10.0)
+            ax.set_ylabel("Simulation Count", fontsize=10.0)
+            ax.tick_params(axis="both", labelsize=9.2)
+            ax.legend(loc="upper left", frameon=True, facecolor="#FAF8F4", edgecolor="#D4CFC2", fontsize=8.8)
             ax.grid(True, axis="y", linestyle=":", color="#D4CFC2")
             fig.tight_layout()
             st.pyplot(fig, use_container_width=True)
@@ -843,11 +1029,10 @@ def main() -> None:
     with f_col2:
         with st.expander("Privacy Policy & Data Governance"):
             st.write(
-                "This dashboard runs locally on the user's workstation and does not transmit scenario inputs, "
-                "telemetry, or farmer records to external servers. All processed tables use anonymized synthetic "
-                "farm identifiers anchored strictly to public aggregate district statistics published by CRS Punjab "
-                "and FAOSTAT. No personally identifiable information (PII), farmer names, phone numbers, or parcel "
-                "coordinates are collected, stored, or shared."
+                "This dashboard runs locally or on Streamlit Community Cloud and does not transmit farmer PII "
+                "to third-party databases. All processed tables use anonymized synthetic farm identifiers "
+                "anchored strictly to public aggregate district statistics published by CRS Punjab and FAOSTAT. "
+                "No farmer names, phone numbers, or parcel coordinates are collected, stored, or shared."
             )
     st.markdown(
         "Punjab Wheat Yield Statistical Decision-Support Pipeline | Official CRS Punjab 2015-2024 | Metric Standard: 1 Maund = 40 kg"
